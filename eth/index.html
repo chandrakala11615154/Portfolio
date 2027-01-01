@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Ethics and compliance course</title>
+<meta name="claude:search" content="An interactive corporate e-learning course on ethics and compliance, about 80 minutes long. The learner walks through eight rooms of an illustrated office building, answering what-would-you-do dilemmas, branching scenarios, sorting activities and a scored final assessment with a certificate. Aubergine, coral and yellow flat illustration. Also known as code of conduct training or compliance training module.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Schibsted+Grotesk:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0f21);--ink:light-dark(#26122b,#f8eaf0);--soft:light-dark(#fbeee9,#301a36);--line:light-dark(#d9c3c9,#5a3d61);--mute:light-dark(#6a5169,#cdb3cb);--deep:#2f1436;--sun:#ffd24a;--coral:#f0664f;--act:light-dark(#2f1436,#ffd24a);--onact:light-dark(#fff,#2f1436);--good:light-dark(#0b6557,#7fe0c9);--mid:light-dark(#8a5300,#ffcf70);--bad:light-dark(#b02318,#ff9f8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Schibsted Grotesk",Arial,sans-serif;line-height:1.1;margin:0;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,40px)}h3{font-size:18px;line-height:1.25}p{margin:0 0 1em;max-width:68ch}a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}[tabindex="-1"]:focus{outline:0}
+.btn{min-height:48px;padding:10px 22px;border:2px solid var(--act);background:var(--act);color:var(--onact);border-radius:6px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+[hidden]{display:none!important}.btn.alt{background:transparent;color:var(--act)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(16px,5vw)}.in{max-width:1180px;margin:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#home .hero{background:linear-gradient(#2f1436 50%,#5c2350 50%);color:#fff;padding:0 max(16px,5vw);overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero .txt{position:relative;z-index:1;align-self:center;padding-block:36px}.hero h1{font-size:clamp(34px,5.2vw,52px);line-height:1.05;margin-bottom:18px}
+.hero .btn{background:var(--sun);border-color:var(--sun);color:var(--deep)}.hero p{color:#f3dfe8}
+.hero .facts{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px;font-size:15px;color:#f3dfe8}
+.hero svg{display:block;width:100%;height:auto;overflow:visible}
+.room{--wall:#54305a;--obj:#3a1b42;--fig:#8a628f}.room.now{--wall:#f0664f;--obj:#5b1f36;--fig:#ffe6da}.room.lit{--wall:#ffd24a;--obj:#7a3b2c;--fig:#2f1436}
+.hero a:focus-visible .frame,.hero a:hover .frame{stroke:#f0664f;stroke-width:6}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:0}.hero .txt{padding-block:30px 8px}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="man"><circle r="9" cy="-44"/><path d="M-13 0v-20q0-13 13-13t13 13V0z"/></g>
+<symbol id="v-start" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><g fill="var(--obj)"><path d="M20 120V34h44v86z"/><rect x="132" y="78" width="104" height="42"/><rect x="126" y="72" width="116" height="8"/><path d="M92 120l-5-24h22l-5 24z"/><path d="M98 96q-22-10-20-34 18 6 20 28 0-26 16-36 8 24-16 42z"/><circle cx="184" cy="30" r="13"/></g><circle cx="56" cy="78" r="3" fill="var(--wall)"/><path d="M184 22v8l6 4" stroke="var(--wall)" stroke-width="3" fill="none"/><use href="#man" x="184" y="72" fill="var(--fig)"/></symbol>
+<symbol id="v-gifts" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><g fill="var(--obj)"><rect x="46" y="80" width="168" height="8"/><path d="M66 88h8v32h-8zM186 88h8v32h-8z"/><rect x="106" y="54" width="48" height="26"/><path d="M130 54q-22-20-22-4 0 4 22 4 22 0 22-4 0-16-22 4z"/></g><path d="M127 54h6v26h-6z" fill="var(--fig)"/><use href="#man" x="72" y="80" fill="var(--fig)"/><use href="#man" x="190" y="80" fill="var(--fig)"/></symbol>
+<symbol id="v-bribery" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><g fill="var(--obj)"><path d="M18 14h104v106H18z"/><rect x="150" y="76" width="44" height="44"/><rect x="198" y="82" width="38" height="38"/><rect x="164" y="40" width="40" height="34"/></g><g stroke="var(--wall)" stroke-width="3"><path d="M18 32h104M18 50h104M18 68h104M18 86h104M172 76v14M184 40v12M217 82v12"/></g><use href="#man" x="92" y="120" fill="var(--fig)"/></symbol>
+<symbol id="v-respect" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><use href="#man" x="56" y="84" fill="var(--fig)"/><use href="#man" x="130" y="84" fill="var(--fig)"/><use href="#man" x="204" y="84" fill="var(--fig)"/><g fill="var(--obj)"><rect x="14" y="84" width="232" height="8"/><path d="M26 92h8v28h-8zM226 92h8v28h-8zM126 92h8v28h-8z"/><rect x="72" y="58" width="36" height="24"/><rect x="146" y="58" width="36" height="24"/><path d="M26 14h50v20H50l-8 8v-8H26z"/></g></symbol>
+<symbol id="v-records" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><g fill="var(--obj)"><rect x="18" y="16" width="46" height="104"/><rect x="70" y="16" width="46" height="104"/><rect x="140" y="82" width="104" height="8"/><path d="M148 90h8v30h-8zM228 90h8v30h-8z"/><rect x="152" y="46" width="48" height="32"/></g><g fill="var(--wall)"><path d="M24 26h34v6H24zM24 42h34v6H24zM24 58h34v6H24zM24 74h34v6H24zM76 26h34v6H76zM76 42h34v6H76zM76 58h34v6H76zM76 74h34v6H76z"/><path d="M158 72V62h6v10zM168 72V56h6v16zM178 72V66h6v6zM188 72V52h6v20z"/></g><use href="#man" x="222" y="82" fill="var(--fig)"/></symbol>
+<symbol id="v-speakup" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><use href="#man" x="76" y="104" fill="var(--fig)"/><use href="#man" x="172" y="104" fill="var(--fig)"/><g fill="var(--obj)"><path d="M44 72h12v28h40V86h12v34H44zM204 72h-12v28h-40V86h-12v34h64z"/><path d="M228 120V52h4v68zM216 52l6-22h16l6 22z"/><path d="M96 16h56v26h-22l-10 10V42H96z"/></g></symbol>
+<symbol id="v-capstone" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><g fill="var(--obj)"><rect x="86" y="10" width="88" height="44"/></g><path d="M96 44l18-12 16 6 32-20" stroke="var(--fig)" stroke-width="4" fill="none"/><use href="#man" x="40" y="86" fill="var(--fig)"/><use href="#man" x="84" y="86" transform="translate(0 0)" fill="var(--fig)"/><use href="#man" x="176" y="86" fill="var(--fig)"/><use href="#man" x="220" y="86" fill="var(--fig)"/><path d="M14 86h232l-10 12H24zM60 98h10v22H60zM190 98h10v22h-10z" fill="var(--obj)"/></symbol>
+<symbol id="v-assessment" viewBox="0 0 260 120"><rect width="260" height="120" fill="var(--wall)"/><path d="M0 14q65 34 130 6t130 0" stroke="var(--obj)" stroke-width="2" fill="none"/><g fill="var(--fig)"><circle cx="34" cy="28" r="4"/><circle cx="74" cy="31" r="4"/><circle cx="116" cy="26" r="4"/><circle cx="164" cy="11" r="4"/><circle cx="210" cy="13" r="4"/></g><g fill="var(--obj)"><path d="M0 92h260v5H0z"/><path d="M12 92h5v28h-5zM52 92h5v28h-5zM92 92h5v28h-5zM132 92h5v28h-5zM172 92h5v28h-5zM212 92h5v28h-5zM248 92h5v28h-5z"/><path d="M196 92V54h5v38zM158 58q40-36 80 0z"/></g><use href="#man" x="70" y="92" fill="var(--fig)"/><use href="#man" x="104" y="92" fill="var(--fig)"/></symbol>
+</defs></svg>
+<main id="home" hidden>
+<section class="hero"><div class="in"><div class="txt">
+<h1 tabindex="-1">Ethics and compliance in practice</h1>
+<p>You have just joined Larkfield Instruments. Nobody will ask you to be unethical. They will ask you to be quick, loyal or practical. What would you do?</p>
+<a class="btn" id="go" href="#start">Start the course</a>
+<div class="facts"><span>About 80 minutes</span><span>8 rooms</span><span>14 stand-alone dilemmas</span><span>5 branching stories</span></div></div>
+<svg viewBox="0 0 700 640" role="group" aria-label="Cutaway of the Larkfield building. Each room is one part of the course.">
+<circle cx="604" cy="86" r="38" fill="#ffe9d6"/><circle cx="590" cy="78" r="34" fill="#2f1436"/>
+<path d="M-1500 640V500h1090v40h90v-70h70v50h80v-90h60v60h110V430h54v-40h44v250zM2200 640V480H880v-50h-60v70h-60V400H660v-50h-36v110h-34v180z" fill="#43193f"/>
+<path d="M96 70h508v570H96z" fill="#f6ddd2"/><path d="M584 70h20v570h-20z" fill="#dfb3a8"/><path d="M80 52h540v24H80z" fill="#2f1436"/><path d="M80 52h540v7H80z" fill="#8a4a70"/>
+<path d="M170 52V18h70v34z" fill="#8a4a70"/><path d="M480 52V6h5v46zM485 8h52l-12 13 12 13h-52z" fill="#f0664f"/>
+<g id="bld"></g><path d="M0 626h700v14H0z" fill="#2f1436"/><path d="M-1500 626h3700v14h-3700z" fill="#2f1436"/></svg></div></section>
+<style>
+.rooms{list-style:none;margin:26px 0 0;padding:0;border-top:3px solid var(--ink)}.rooms a{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:6px 24px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.rooms svg{width:132px;display:block;border-radius:4px}.rooms h3{font-size:21px}.rooms p{margin:4px 0 0;color:var(--mute);font-size:16px}.rooms a:hover h3{text-decoration:underline}.rooms b{white-space:nowrap;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+@media(max-width:600px){.rooms a{grid-template-columns:84px minmax(0,1fr)}.rooms svg{width:84px}.rooms b{grid-column:2}}
+</style>
+<section class="band"><div class="in"><h2>The rooms at Larkfield</h2>
+<ol class="rooms" id="rooms"></ol>
+<p style="margin-top:22px">Take the rooms in order the first time, because your decisions follow you to the boardroom. Your progress is kept in this browser, so you can stop and come back.</p>
+<p style="color:var(--mute);font-size:15px">Larkfield Instruments, its people and its policies are invented for training. The course gives general information and is not legal advice.</p>
+<div class="foot"><a class="btn alt" href="#design">Course design notes</a><button class="btn alt" data-a="reset">Start again from zero</button></div></div></section>
+</main>
+<style>
+#bar{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:0 max(16px,5vw)}#bar .in{display:flex;gap:16px;align-items:center;min-height:56px;justify-content:space-between}#bar a{min-height:44px;display:flex;align-items:center;font-weight:700}#bar span{font-size:15px;text-align:right}
+#prog{height:5px;background:#5c2350;margin:0 calc(-1*max(16px,5vw))}#prog i{display:block;height:5px;background:var(--sun);transition:width .3s}
+.scene{background:var(--wall)}.scene svg{display:block;width:100%;max-width:1180px;height:clamp(150px,21vw,230px);margin:auto}
+#stage{max-width:820px;margin:auto;padding:clamp(26px,4vw,48px) 16px 40px}#stage>h2{margin-bottom:20px}
+.aim{background:var(--soft);padding:14px 18px;border-radius:6px}
+.say{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;margin:18px 0;align-items:start}.say svg{width:64px;height:64px;border-radius:50%}.say div{background:var(--soft);border-radius:4px 16px 16px 16px;padding:12px 18px}.say p{margin:4px 0 0}.say b{font-size:15px}.say small{font-size:14px;color:var(--mute);font-weight:400}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:22px 0}.trio>div{border-top:4px solid var(--coral);padding-top:12px}.trio p{margin:6px 0 0;font-size:16px}@media(max-width:640px){.trio{grid-template-columns:minmax(0,1fr)}}
+.note{background:light-dark(#fff1c2,#4b3413);border-radius:6px;padding:14px 18px;margin:20px 0}.law{border:2px solid var(--line);border-radius:6px;padding:16px 20px;margin:20px 0;font-size:16px}.law ul{margin:8px 0 0;padding-left:20px}.law li{margin-bottom:6px}.law p{margin:8px 0 0}
+.policy dt{font-weight:700;font-size:18px;margin-top:14px}.policy dd{margin:2px 0 0;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.q{font:800 clamp(21px,3vw,26px)/1.2 "Schibsted Grotesk",Arial,sans-serif;margin:28px 0 14px}
+.opts{display:grid;gap:10px}.opt{text-align:left;padding:14px 18px;border:2px solid var(--line);border-radius:8px;background:var(--bg);width:100%;min-height:52px}.opt:not(:disabled):hover{border-color:var(--act)}.opt[aria-pressed=true]{border-color:var(--act);background:var(--soft)}.opt:disabled{cursor:default}
+.g{font-weight:700;display:block;font-size:15px;margin-bottom:2px}.g2{color:var(--good)}.g1{color:var(--mid)}.g0{color:var(--bad)}
+.fb{padding:16px 18px;border-radius:8px;background:var(--soft);margin:16px 0}.fb p:last-child{margin:0}.deb{margin-top:22px;padding-top:18px;border-top:3px solid var(--ink)}
+.item{padding:16px 0;border-bottom:1px solid var(--line)}.item>p{margin-bottom:10px}.bins{display:flex;flex-wrap:wrap;gap:8px}.bins button{min-height:44px;padding:8px 14px;border:2px solid var(--line);background:var(--bg);border-radius:22px;font-size:15px}.bins button:not(:disabled):hover{border-color:var(--act)}.bins button.ok{border-color:var(--good);color:var(--good);font-weight:700}.bins button.no{border-color:var(--bad);color:var(--bad);text-decoration:line-through}.bins button:disabled{cursor:default}.item small{display:block;margin-top:8px;font-size:15.5px;line-height:1.5}
+.doc{border:2px solid var(--line);border-radius:8px;overflow:hidden;margin:18px 0}.doc h3{background:var(--soft);padding:14px 18px}.doc .opt{border:0;border-top:1px solid var(--line);border-radius:0;display:grid;grid-template-columns:26px minmax(0,1fr);gap:12px}.doc .box{width:22px;height:22px;border:2px solid var(--ink);border-radius:4px;margin-top:2px;display:grid;place-items:center;font-size:16px;line-height:1;font-weight:700}.doc small{display:block;font-size:15.5px;margin-top:5px}
+.cards details{border-bottom:1px solid var(--line)}.cards summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px;align-items:center;padding:14px 0}.cards summary::-webkit-details-marker{display:none}.cards .L{font:800 34px/56px "Schibsted Grotesk",Arial;text-align:center;background:var(--sun);color:var(--deep);border-radius:6px}.cards details>div{padding:0 0 16px 74px}@media(max-width:600px){.cards details>div{padding-left:0}}
+textarea,input[type=text]{width:100%;border:2px solid var(--line);border-radius:8px;padding:14px;background:var(--bg);font-size:17px;line-height:1.5}textarea{min-height:140px;resize:vertical}
+.bars{margin:20px 0}.bars div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 52px;gap:12px;align-items:center;padding:7px 0}.bars i{display:block;height:30px;width:var(--w);background:var(--coral);border-radius:0 4px 4px 0}.bars .dim{background:light-dark(#8a628f,#a884ad)}.bars b{font:800 22px "Schibsted Grotesk",Arial}@media(max-width:520px){.bars div{grid-template-columns:minmax(0,1fr) 52px}.bars span{grid-column:1/-1}}.src{font-size:15px;color:var(--mute)}
+.scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.scale button{min-height:60px;border:2px solid var(--line);border-radius:8px;background:var(--bg);font-weight:800;font-size:20px}.scale button[aria-pressed=true]{background:var(--act);color:var(--onact);border-color:var(--act)}.ends{display:flex;justify-content:space-between;font-size:15px;color:var(--mute);margin-top:6px}
+.tag{font-weight:700;color:light-dark(#b0341f,#ff9d8a);margin-bottom:6px}.end{border-radius:8px;padding:22px 24px;background:var(--deep);color:#fff;margin:18px 0}.end h3{font-size:26px;margin-bottom:12px}.end p:last-child{margin:0}.end .g2{color:#8ff0da}.end .g1{color:#ffd98a}.end .g0{color:#ffb0a3}
+#nav{border-top:1px solid var(--line);max-width:820px;margin:auto;padding:18px 16px 60px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}#hint{font-size:15px;color:var(--mute);flex:1 1 160px;text-align:center}
+.cert{background:#fff;color:#2f1436;border:10px solid #2f1436;outline:4px solid #ffd24a;outline-offset:-18px;padding:clamp(34px,6vw,60px) clamp(26px,6vw,60px);margin:22px 0;text-align:center}.cert h3{font-size:clamp(24px,4vw,34px)}.cert .nm{font:800 clamp(26px,5vw,42px)/1.15 "Schibsted Grotesk",Arial;margin:20px auto;border-bottom:3px solid #f0664f;padding-bottom:10px;overflow-wrap:anywhere}.cert p{margin-inline:auto}.cert small{font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}table{border-collapse:collapse;width:100%;font-size:16px;margin:18px 0}th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+#stage h2+h3,#stage h3.sec{font-size:23px;margin:34px 0 10px}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-weight:700;font-size:14px;color:var(--mute)}}
+</style>
+<div id="course" hidden><header id="bar"><div class="in"><a href="#home">Building</a><span id="where"></span></div><div id="prog"><i></i></div></header>
+<div id="scene" class="scene room lit" aria-hidden="true"></div><main id="stage"></main>
+<nav id="nav" aria-label="Course navigation"><button class="btn alt" data-a="prev">Back</button><span id="hint" role="status"></span><button class="btn" data-a="next">Next</button></nav></div>
+<div class="sr" id="live" role="status" aria-live="polite"></div>
+<script>{
+// ---------- People ----------
+const WHO = {
+  ruth:['Ruth Adler','Operations director, your manager','#f2c3a4','#9b9aa3','#1f5f6b','bob'],
+  daniel:['Daniel Reyes','Engineer on your team','#c98d63','#2a1a18','#e08a2b','short'],
+  tomasz:['Tomasz Zielinski','Head of sales','#f4cdb0','#7a4a25','#33407a','short'],
+  priya:['Priya Nair','Finance controller','#a86c45','#1c1216','#b3365b','long'],
+  amara:['Amara Okafor','Ethics and compliance lead','#6d4129','#17100f','#d9a520','curl'],
+  mei:['Mei Tan','Data analyst','#f0cba6','#17131c','#4b8a7b','bob'],
+  karim:['Karim Haddad','Shipping agent','#c79468','#262020','#6b5b95','beard'],
+  helen:['Helen Moss','Procurement, Riverside Hospitals','#f3c9b3','#a4522c','#4f6d8a','long']};
+const face = k => { const [, , s, h, c, y] = WHO[k];
+  const back = {bob:`<path d="M15 30q0-20 17-20t17 20v13H15z" fill="${h}"/>`, long:`<path d="M14 30q0-21 18-21t18 21v27H14z" fill="${h}"/>`, curl:`<circle cx="32" cy="22" r="18" fill="${h}"/>`, short:'', beard:''}[y];
+  const top = {bob:'M19 28q2-13 13-13t13 13q-9-1-13-7-4 6-13 7z', long:'M19 29q1-14 13-14t13 14q-10-3-13-12-3 9-13 12z', curl:'M20 25q3-9 12-9t12 9q-12-5-24 0z', short:'M18 27q-1-16 14-16t14 16q-3-7-6-8-9 3-17 0-4 2-5 8z', beard:'M18 27q-1-16 14-16t14 16q-3-7-6-8-9 3-17 0-4 2-5 8z'}[y];
+  return `<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M0 0h64v64H0z" fill="#ffd9a8"/>${back}<path d="M8 64q2-16 24-16t24 16z" fill="${c}"/><path d="M27 40h10v9q-5 5-10 0z" fill="${s}"/><ellipse cx="32" cy="31" rx="12" ry="14" fill="${s}"/>${y === 'beard' ? `<path d="M20 32q0 15 12 15t12-15q-4 5-12 5t-12-5z" fill="${h}"/>` : ''}<path d="${top}" fill="${h}"/><circle cx="27.500" cy="31" r="1.500" fill="#1c1216"/><circle cx="36.500" cy="31" r="1.500" fill="#1c1216"/><path d="M28.500 38q3.500 2.500 7 0" stroke="${y === 'beard' ? '#f0cba6' : '#1c1216'}" stroke-width="1.500" fill="none" stroke-linecap="round"/></svg>`; };
+const say = (k, t) => `<div class="say">${face(k)}<div><b>${WHO[k][0]} <small>${WHO[k][1]}</small></b><p>${t}</p></div></div>`;
+// ---------- Course content, part 1 ----------
+// Screen types: read, cards, wwyd, branch, sort, pick, write, poll
+// Option format: [choice text, grade 0-2, what happens, next node, flags]
+const M = [];
+
+M.push({id:'start', room:'Lobby', title:'The STOP check', mins:11,
+aim:'Use four quick questions to choose a defensible action when you are under pressure.',
+s:[
+{t:'read', h:'Welcome to Larkfield Instruments', b:`
+<p>Larkfield makes the bedside monitors that tell a nurse when a patient's heart rate drops. It has 2,400 people, a good reputation and, this quarter, a very large hospital contract in play.</p>
+<p>You start today as a project lead. It is your first role with a budget, a team and a signature that means something.</p>
+${say('ruth','Good to have you. One thing before the diary fills up. Nobody here will ever ask you to do something "unethical". They will ask you to be quick, or loyal, or practical. Learn to hear the difference.')}
+<p>In this course you will move through eight rooms in this building. In most of them somebody wants an answer from you. There is rarely one obviously wicked option, and what you decide in the early rooms comes back when you reach the boardroom.</p>
+<div class="note"><b>How your choices work.</b> Your first answer is the one recorded. After that you can open the other options and see how each would have played out. You learn as much from the ones you did not pick.</div>`},
+
+{t:'poll', id:'pre', h:'Before you begin', b:`<p>Be honest with yourself here. Nobody sees this but you, and you will answer it again at the end.</p>`,
+q:'If a senior colleague asked you for something that felt slightly wrong, how confident are you that you would know what to do, and do it?'},
+
+{t:'wwyd', id:'w1', h:'A quick favour before lunch', b:`
+<p>It is 11:40 on your first Tuesday. Ruth, your manager, stops by with a tablet. A courier is waiting for twelve refurbished monitors going to a clinic. Each one needs a second person to sign that they witnessed the alarm test.</p>
+${say('daniel','I ran all twelve, they are fine. You watched most of them, didn\'t you?')}
+${say('ruth','I just need the second signature so the van can go. Daniel has never missed a fault in six years.')}
+<p>You watched nine. You were on the phone for the last three.</p>`,
+opts:[
+['Sign for all twelve. Daniel is reliable, and Ruth, who is responsible for the process, is asking you directly.',0,`The van leaves on time and Ruth thanks you. Nothing goes wrong with the monitors. But your name now confirms something you did not see, and the second signature exists precisely for the day when Daniel is tired. If one unit fails, the investigation starts with your statement, which was untrue when you made it.`],
+['Sign for the nine you saw, and ask Daniel to rerun the last three while you watch.',2,`The rerun takes eleven minutes. The courier grumbles. Ruth looks at the clock, then at you, and says, "Fair enough." The record says exactly what happened, and Daniel has learned that your signature is worth having.`],
+['Sign for all twelve and add a comment in the notes field saying you were called away for part of the session.',1,`You feel better for having mentioned it, and it is more honest than silence. But the form still says "witnessed" twelve times, and the comment contradicts it. An auditor would ask why you signed at all. A true note does not repair a false signature.`],
+['Decline to sign any of them, and suggest Ruth finds someone who has more experience of the test.',1,`You have protected yourself, and nothing false has been recorded. But nine of those tests you can honestly vouch for, and passing the problem on invites the next person to sign for twelve they never saw. There was a solution within reach.`]],
+d:`Look at what made this hard. The equipment was probably fine, the people were decent, and the request was small. Most ethical failures at work begin like this, with a reasonable person, a deadline and a signature.`},
+
+{t:'read', h:'Why good people sign things they should not', b:`
+<p>In the 1950s the criminologist Donald Cressey interviewed people imprisoned for breaching financial trust. Few saw themselves as criminals. Three conditions kept appearing together, and investigators still use them today.</p>
+<div class="trio">
+<div><h3>Pressure</h3><p>A target, a debt, a deadline, or a boss standing at your desk with a tablet.</p></div>
+<div><h3>Opportunity</h3><p>A gap in the process. Nobody checks whether the witness really watched.</p></div>
+<div><h3>Rationalisation</h3><p>The sentence that lets you feel all right about it. "Daniel has never missed one."</p></div>
+</div>
+<p>You often cannot remove the pressure, and you may not control the process. The third condition happens inside your own head, so it is the one you can always catch. The trick is to recognise the sentence as you say it.</p>`},
+
+{t:'sort', id:'s1', h:'Name that excuse', b:'<p>You will hear all of these at work, sometimes in your own voice. Sort each one by the kind of excuse it is.</p>',
+bins:['Everyone does it','It is not my call','Nobody is hurt','Just this once'],
+items:[
+['"Sales always rounds the figures up. That is just how forecasting works here."',0,'Common practice tells you what people get away with. It says nothing about whether it is right.'],
+['"Ruth approved it, so it is on her if there is a problem."',1,'Your name on a document is your statement. A manager\'s approval does not transfer it.'],
+['"It is a rounding error to a company this size. They will never notice."',2,'Somebody is usually affected: a customer, a colleague who gets blamed, or the next person who copies you.'],
+['"We are two days from quarter end. We will do it properly next time."',3,'Next quarter has an end too. An exception made under pressure tends to become the method.'],
+['"I only process the forms. If the content is wrong, that is for somebody else."',1,'If you noticed, you are part of it. You need not solve it, but you do need to raise it.'],
+['"The data is anonymous-ish, and it is not as if anyone would come looking for it."',2,'The people in the data would disagree. Harm you cannot see from your desk is still harm.'],
+['"Every supplier takes the buying team to that match. It would look odd to refuse."',0,'It would look odder in a news report about how the contract was awarded.']]},
+
+{t:'cards', id:'c1', h:'The STOP check', b:`<p>When you notice pressure or an excuse, run these four questions. With practice they take under a minute. Open each one.</p>`,
+cards:[
+['S','Spot the pressure','What is pushing me towards yes? Time, money, loyalty, or somebody\'s seniority?','Naming it out loud takes away some of its force. "We are rushing because the courier is here" makes it obvious that the courier could wait eleven minutes.'],
+['T','Test the choice','Is it legal? Is it within policy? Would I be comfortable explaining it to the person it affects?','All three have to pass. Plenty of poor decisions are perfectly legal. Picture the nurse who relies on monitor number eleven, and explain your signature to her.'],
+['O','Open it up','Who has no stake in the answer, and have I asked them?','Secrecy is a warning sign in itself. If you would rather a certain person did not find out, that is the person to talk to. Compliance teams answer "is this all right?" questions all day.'],
+['P','Put it on record','Have I written down what I decided and why, and followed it through?','A two-line email today protects you far better than your memory will in a year. It also lets others correct you while it is still cheap to fix.']]},
+
+{t:'sort', id:'s2', h:'Legal, allowed, or right?', b:'<p>The T in STOP has three parts. Decide which one each of these situations trips over first.</p>',
+bins:['Likely to break the law','Breaks company policy','Allowed, but is it right?'],
+items:[
+['Paying a tax inspector to overlook a late filing.',0,'Bribing a public official is a crime almost everywhere in the world.'],
+['Booking a flight outside the travel system because it is slightly cheaper.',1,'Not illegal, and well meant. But the system is how the company finds people in an emergency.'],
+['Giving a struggling colleague a low rating without ever having told them there was a problem.',2,'No rule was broken. It is still unfair, and they would be right to feel ambushed.'],
+['Agreeing prices with a competitor before a public tender.',0,'This is bid rigging. In many countries, individuals can go to prison for it.'],
+['Using your work laptop to run an online shop on Sundays.',1,'Policy covers use of company equipment and outside work, even in your own time.'],
+['Letting a customer believe a feature is included when you know it costs extra.',2,'You might defend every word you said. The impression you left is what counts, and it could cross into mis-selling.']]},
+
+{t:'wwyd', id:'w2', h:'The dinner on the expense sheet', b:`
+<p>You approve your team's expenses for the first time. Daniel has claimed 96 euros for dinner on a customer visit. The receipt shows two main courses and two glasses of wine. The visit report says he travelled alone.</p>
+<p>Daniel worked three weekends last month without complaint. The claim is within the nightly limit if nobody looks at the detail.</p>`,
+opts:[
+['Approve it. He has earned far more than that in unpaid weekends, and the total is within the limit.',0,`Daniel never knows you saw it. Next month there are two such dinners. You have created a private system of compensation that depends on you not mentioning it. If his weekends deserve reward, that is a real conversation to have with HR in the open.`],
+['Reject the claim and copy in Finance, so that there is a clear record you handled it by the book.',1,`Finance opens a query, and Daniel finds out from an automated email. It turns out a hospital engineer joined him and he forgot to name her. The claim was fine and the report was incomplete. You followed procedure but skipped the simplest step, and it cost you some trust.`],
+['Ask Daniel privately who the second meal was for, then decide once you have heard his answer.',2,`"Oh, that was Ines from the hospital. I should have put her name on it." He corrects the claim in two minutes. Had it been his partner, you would have asked him to remove the cost and explained why. In either case, you asked before you judged.`],
+['Approve it this time, and send the whole team a general reminder about the expenses policy.',1,`Everyone wonders who the email is about. Daniel does not realise it is him, so nothing is corrected. General reminders are often a way to avoid one specific, slightly awkward conversation.`]],
+d:`Integrity applies in both directions. Ignoring a problem is one failure, and assuming the worst about someone is another. A neutral question deals with both.`},
+
+{t:'write', id:'j1', h:'Say it in your own words', b:`<p>Go back to the twelve monitors. Ruth is in front of you and the van is waiting. Write the sentence or two you would really say to her. Keep it natural, because you will need these words one day.</p>`,
+model:`"I saw nine of them, so I can sign for nine now. If Daniel reruns the other three while I watch, we will have the lot in ten minutes. Can you ask the courier to hang on?"`,
+why:`It states a fact, offers a solution and gives Ruth something easy to do. There is no accusation and no lecture, which makes it much easier for her to agree.`}
+]});
+
+M.push({id:'gifts', room:'Meeting room', title:'Gifts and conflicts of interest', mins:10,
+aim:'Decide whether to accept, disclose or decline an offer or relationship under policy.',
+s:[
+{t:'wwyd', id:'w3', h:'The hamper', b:`
+<p>A courier leaves a box on your desk. Inside are cheese, wine and a card: "Looking forward to a great partnership! From all at Castellan Components." You would guess it cost about 120 euros.</p>
+<p>Castellan is one of three suppliers bidding to make a circuit board for you. You open the bids in nine days.</p>
+${say('tomasz','Lucky you. Share it round the team and it is not really a gift, is it? It is morale.')}`,
+opts:[
+['Share it with the whole floor, so that nobody can say you personally gained from it.',0,`Forty people enjoy Castellan's cheese and learn Castellan's name. Two of them help score the bids. Sharing a gift spreads the influence. It does not remove it, and the other two bidders would be right to object.`],
+['Keep it sealed, tell your manager and Compliance today, and return it with a polite note.',2,`Amara in Compliance logs it in the gifts register and gives you a standard note thanking Castellan and explaining that you cannot accept gifts during a tender. Castellan's account manager apologises, since she had not realised. The bid carries on, clean on both sides.`],
+['Accept it, but make a private promise to score Castellan exactly as you would have otherwise.',0,`You mean it. But research on reciprocity suggests that even small gifts nudge people who sincerely believe they are unaffected. And if Castellan wins, you cannot prove your private promise to anyone.`],
+['Send it back yourself without telling anyone, since the matter is closed once it has gone.',1,`Returning it was right. But there is no record, so if someone saw the box arrive, all they know is that you were sent wine by a bidder. The register exists to protect you as much as the company.`]],
+d:`Timing changed everything here. The same hamper in a quiet month, from a supplier with no live bid, would be a much smaller matter, though still worth registering at that value.`},
+
+{t:'read', h:'What the Larkfield policy says', b:`
+<p>Most gift policies share the same structure. This is the Larkfield version, and you will need it in a moment.</p>
+<dl class="policy">
+<dt>Usually fine</dt><dd>Token items and modest working meals worth under 50 euros, given openly, with no decision pending. Branded pens, coffee, a sandwich lunch in a meeting.</dd>
+<dt>Ask first</dt><dd>Anything worth 50 euros or more, any travel or event ticket, and anything offered <em>to</em> a public official, whatever its value. Get written approval and enter it in the register.</dd>
+<dt>Always decline</dt><dd>Cash or anything like cash, including gift cards. Anything from a bidder during a live tender. Anything with a condition attached, spoken or hinted.</dd>
+</dl>
+<p>If refusing would cause real offence, for example at a formal ceremony, accept politely on behalf of the company and hand the item to Compliance the next working day.</p>
+<div class="note"><b>The number is not the point.</b> A 45 euro gift intended to sway a decision is wrong, and a 60 euro dinner among a dozen partners may be fine. The limits are there to start the conversation.</div>`},
+
+{t:'sort', id:'s3', h:'Accept, ask or decline?', b:'<p>Apply the policy to each offer. The policy is what matters, not your instinct.</p>',
+bins:['Usually fine','Ask first','Always decline'],
+items:[
+['A supplier you already work with buys sandwiches during a four-hour design review. No tender is open.',0,'Modest, open and connected to the work.'],
+['A courier company sends each customer a 25 euro supermarket gift card.',2,'Gift cards count as cash. The low value does not change that.'],
+['You want to take a public hospital\'s head of procurement for a 30 euro lunch.',1,'She is a public official. Anything offered to an official needs approval first, at any value.'],
+['A software vendor offers you a free conference ticket worth 600 euros. You are not buying anything from them now.',1,'It may well be approved. The value, and the possibility of future business, mean someone else should decide.'],
+['A bidder in your live tender offers coffee and a tour of their factory, travel paid by them.',2,'The tender is live. If you need a site visit, Larkfield arranges and pays for it, and offers the same to every bidder.'],
+['A grateful clinic sends the team a handmade card and a tin of biscuits.',0,'Token value, open, nothing expected. Enjoy the biscuits.'],
+['A distributor offers "a little something for your holiday" once their contract renewal goes through.',2,'There is a condition attached, so this is an attempted bribe. Decline and report it.'],
+['A long-standing partner in another country presents you with an engraved silver bowl at a public ceremony.',1,'Accept on behalf of the company to avoid offence, then hand it to Compliance to register.']]},
+
+{t:'read', h:'When your loyalties pull two ways', b:`
+<p>A conflict of interest means a personal interest could affect your judgement at work, or could reasonably look as though it does. Having one is not misconduct. Most people will have several in a career. Hiding one is what turns it into misconduct.</p>
+<div class="trio">
+<div><h3>Actual</h3><p>You are choosing between bidders and one belongs to your sister. The pull exists right now.</p></div>
+<div><h3>Potential</h3><p>Your partner is interviewing at a supplier. Nothing yet, but you can see it coming.</p></div>
+<div><h3>Perceived</h3><p>You have no real influence, but a fair-minded outsider would raise an eyebrow.</p></div>
+</div>
+<p>All three are handled the same way: disclose early, in writing, and let somebody else decide what happens next. Usually the answer is a small adjustment, such as someone else scoring that bid.</p>
+<p>Perceived conflicts frustrate people the most, because "I have done nothing wrong". That may be true. The problem is that nobody else has any way to know it.</p>`},
+
+{t:'branch', id:'b1', h:'A familiar name on the bid list', start:'a', nodes:{
+a:{b:`<p>You are on the panel choosing the circuit board supplier. The shortlist arrives, and the third name is Merrow Electronics. Your brother-in-law, Sam, became their operations manager in spring. You get on well and see each other most Sundays.</p>
+<p>Sam does not work on bids. You doubt he even knows about this one. The panel meets on Thursday, and you are one of five scorers.</p>`,
+opts:[
+['Tell the panel chair and Compliance today, before you open any of the bids.',2,`You write three lines to Priya, who chairs the panel, and copy Amara. It feels faintly ridiculous to declare Sunday lunch.`,'b_dis',{coi:'yes'}],
+['Say nothing for now. Sam is not involved, so check whether Merrow is even competitive first.',1,`It seems proportionate. Why cause a fuss over a bid that may come last? You open the documents and start scoring.`,'b_wait',{coi:'late'}],
+['Stay quiet and mark Merrow slightly lower than you otherwise would, so that nobody can call it favouritism.',0,`You knock a point off Merrow on delivery. You feel scrupulously fair.`,'b_low',{coi:'no'}]]},
+b_dis:{b:`${say('priya','Thanks for telling me early. It is an easy fix. You score the other two on technical quality, and Omar will score Merrow. Please don\'t talk about the tender with Sam.')}
+<p>On Sunday, Sam carries the plates in and says, "I hear we are bidding for some work with you. Anything I should know?"</p>`,
+opts:[
+['"I can\'t talk about it, and I have told work that we are related. How was the holiday?"',2,`Sam laughs, a bit embarrassed. "Right. Of course." You mention the exchange to Priya on Monday, in one line. The subject never comes up again.`,'e_clean'],
+['"Not really. Just make sure the delivery plan is strong, because everyone weighs that heavily."',0,`It was a throwaway line, and the criterion is in the published documents. But "weighs heavily" is not. On Tuesday Merrow submits a revised delivery section.`,'e_leak',{coi:'late'}]]},
+b_wait:{b:`<p>Merrow turns out to be very good. On your sheet they come first by a narrow margin. The scores are due in an hour, and now a disclosure looks awkward, because Priya will ask why you did not say so on Monday.</p>`,
+opts:[
+['Disclose now, explain the delay, and offer to have your scores set aside.',2,`Priya is quiet for a moment. "I wish I had known on Monday." She voids your scores, brings in Omar, and moves the panel meeting to Friday. It is uncomfortable for a day, and then it is over.`,'e_late',{coi:'late'}],
+['Submit the scores. You were fair, and raising it now would only cast doubt on an honest result.',0,`Merrow wins by a single point. Six weeks later a losing bidder looks at Sam's public profile, sees your wedding photo, and writes to the chief executive.`,'e_found',{coi:'no'}]]},
+b_low:{b:`<p>Merrow misses first place by one point, the point you took off. Omar on the panel says, "I had them well ahead on delivery. What did you see?"</p>`,
+opts:[
+['Admit it: "Nothing. My brother-in-law works there and I overcorrected. I should have disclosed it."',2,`The room goes quiet, then practical. The scoring is rerun without you. Priya tells you later that she respects the honesty, but would have preferred it on Monday.`,'e_late',{coi:'late'}],
+['Defend the score. "I just thought their timetable looked optimistic."',0,`Omar shrugs. You have now given a false reason in a recorded meeting, in order to hide a relationship that would have been harmless had you mentioned it.`,'e_found',{coi:'no'}]]},
+e_clean:{end:2,h:'The best supplier won, and nobody doubted it',b:`<p>Merrow came second. When a losing bidder asked for a review, Priya's file showed your disclosure, dated before the bids were opened, and the matter closed the same afternoon.</p><p><b>What made the difference:</b> you disclosed at the moment when it cost nothing. A conflict declared before the decision is paperwork. The same conflict discovered afterwards is an investigation.</p>`},
+e_late:{end:1,h:'Repaired, at a price',b:`<p>The tender was saved, and the final result was sound. But the panel ran twice, the project lost a week, and for a while people double-checked your work.</p><p><b>What made the difference:</b> you told the truth when it had become hard to do. That counts. Next time, notice that the discomfort only grew while you waited.</p>`},
+e_leak:{end:0,h:'One helpful sentence',b:`<p>The revised submission stood out. When Priya asked where the emphasis on delivery had come from, Sam answered honestly. Merrow was disqualified, although it could have won fairly, and you were removed from the panel.</p><p><b>What made the difference:</b> disclosure is the first half. Keeping to the arrangement is the second. Bidders must all have the same information, even when the hint seems trivial.</p>`},
+e_found:{end:0,h:'It looked exactly like what it was not',b:`<p>You had not taken a cent. But an outsider now sees a hidden family tie, a one-point margin and an evaluator who never mentioned it. The tender was cancelled, and you spent two months in interviews.</p><p><b>What made the difference:</b> your fairness was real, and you had no means of proving it. Scoring a relative lower is not fairness either. It harms the bidder and hides the conflict at the same time.</p>`}}},
+
+{t:'wwyd', id:'w4', h:'Daniel\'s weekend project', b:`
+${say('daniel','Quick one. A start-up has asked me to advise them, two weekends a month, paid. They make wearable heart sensors for runners. They are not competitors, really. Do I need to tell anyone?')}
+<p>Daniel is your best engineer, and you would hate to lose him. Larkfield has a small, unannounced research project on wearables. He is not on it, and does not know it exists.</p>`,
+opts:[
+['Tell him it sounds fine, since it is in his own time and it is a different market from ours.',0,`Daniel signs with the start-up. Seven months later Larkfield announces its wearable range, and he has been advising a direct competitor with your blessing. You were not the right person to clear it, and you had information that should have made you pause.`],
+['Warn him privately that Larkfield is working on wearables, so he can see why it is a problem.',0,`He understands at once. He also now knows about a confidential project that he was not cleared for, and he may be about to talk to a company that would love to hear of it. You solved one problem by creating a worse one.`],
+['Ask him to submit an outside-work request before agreeing to anything, and tell Compliance about the overlap yourself.',2,`Daniel fills in a short form. Separately, you tell Amara about the overlap. She declines the request on the ground that the field is too close, without revealing the project, and suggests a university mentoring role that he ends up enjoying.`],
+['Say no. It is simpler to rule out any outside work than to debate each case.',1,`It avoids the conflict, but the policy allows outside work with approval. Daniel later finds out that a colleague in another team had a similar request approved, and concludes that you invented a rule. Use the process that exists.`]],
+d:`Notice that you held a piece of information you could not share. You can still act on it, by routing the decision to someone who can weigh the whole picture.`},
+
+{t:'write', id:'j2', h:'Write the disclosure', b:`<p>Draft the message you would send to Priya about Sam and Merrow Electronics. Aim for three or four sentences.</p>`,
+model:`"Hi Priya, before I open the bids: my brother-in-law, Sam, is operations manager at Merrow Electronics. He is not involved in the bid as far as I know, and we have not discussed it. I am happy to step back from scoring Merrow, or from the panel, whichever you and Amara prefer. I won't open the documents until I hear from you."`,
+why:`It gives the relationship, what you know, and an offer to step back, and it leaves the decision with someone else. It does not argue that you would be fair anyway. That is for others to judge.`}
+]});
+
+M.push({id:'bribery', room:'Loading bay', title:'Bribery and third parties', mins:11,
+aim:'Spot the red flags in payments and third-party dealings, and respond without paying.',
+s:[
+{t:'branch', id:'b2', h:'The shipment that will not move', start:'a', nodes:{
+a:{b:`<p>Sixty monitors are sitting in a customs shed abroad. A new hospital wing opens on Monday and has no equipment without them. It is Thursday afternoon. Karim, your local shipping agent, calls.</p>
+${say('karim','The papers are perfect. But the officer says there is a queue. For 200 in cash there is no queue. Everyone here pays it. I can take care of it and put it on my invoice as handling.')}`,
+opts:[
+['Tell Karim not to pay, and ask him for the officer\'s name and the official reason for the hold.',2,`Karim sighs. "You will wait, my friend." But he goes to ask.`,'b_ref',{bribe:'no'}],
+['Agree. It is a small sum, patients need the equipment, and it only speeds up what we are owed.',0,`The monitors clear in forty minutes. Karim's invoice reads "handling, 200". On Friday he calls again.`,'b_paid',{bribe:'yes'}],
+['Tell Karim to do whatever is normal locally, and say you do not need to know the details.',0,`"Understood," says Karim. The monitors clear that evening. You feel relieved, and slightly sick.`,'b_blind',{bribe:'yes'}]]},
+b_ref:{b:`<p>Karim calls back an hour later. There is no written reason for the hold. The officer has become vague. It is now 5 pm on Thursday.</p>`,
+opts:[
+['Call Compliance and Ruth now, ask for a supervisor at customs in writing, and warn the hospital of a possible delay.',2,`Amara has seen this before. She sends a formal letter quoting the customs office's own published clearance times, and asks for the reason for delay in writing. Ruth finds twenty loan units in a nearby warehouse, just in case.`,'e_good'],
+['Handle it alone. Email customs yourself, and tell Ruth and the hospital only if it is still stuck on Monday.',1,`Your email sits unread over the weekend. On Monday morning the hospital has an opening ceremony and an empty wing, and hears about the problem from you for the first time.`,'e_alone']]},
+b_paid:{b:`${say('karim','The officer remembers us now. For the next shipment he says 500. Also, his colleague would like to be considered.')}
+<p>You realise that "handling, 200" is already in Larkfield's accounts, approved by you.</p>`,
+opts:[
+['Refuse, and tell Compliance everything today, including the payment you already approved.',2,`It is the worst phone call of your month. Amara listens, asks for the dates, and says, "I am glad you called before the second one." She stops the invoice and brings in the lawyers.`,'e_confess',{bribe:'told'}],
+['Refuse the 500 but keep quiet about the 200, since it is done and cannot be undone.',0,`Karim is annoyed. The next shipment is held for three weeks. The officer has a note of exactly who paid him, and so does Karim.`,'e_hidden']]},
+b_blind:{b:`<p>Next month, a finance analyst asks about a line in Karim's invoice: "Facilitation, 200, as agreed with client." Your name is beside it.</p>`,
+opts:[
+['Tell her what you suspect, and go with her to Compliance.',2,`You admit that you told Karim you did not want to know. Amara writes it down without expression. "That sentence," she says, "is what a prosecutor calls wilful blindness."`,'e_confess',{bribe:'told'}],
+['Say it is a normal local charge, and ask her to file it under freight.',0,`She files it. There is now a payment you suspect was a bribe, and an accounting entry you know is misleading. In several legal systems the second is an offence in its own right.`,'e_hidden']]},
+e_good:{end:2,h:'Forty monitors on Friday, sixty by Tuesday',b:`<p>The letter reached a supervisor who had no wish to explain the delay in writing. Two pallets cleared on Friday, and the last on Tuesday. The loan units covered the gap, and the wing opened on time.</p><p><b>What made the difference:</b> you asked for the reason in writing. Officials who demand small bribes rely on nobody writing anything down. You also told people early enough for a plan B to exist.</p><p>It does not always end this neatly. Sometimes refusing costs a contract. Larkfield's policy says that no employee will be penalised for business lost by refusing to pay.</p>`},
+e_alone:{end:1,h:'The right answer, on your own',b:`<p>You did not pay, and that matters most. But the hospital postponed its opening, and Ruth was blindsided in front of the customer. The loan units were available all along, twenty kilometres away.</p><p><b>What made the difference:</b> refusing a bribe is a company problem, not a personal test of character. Raise it quickly and you gain lawyers, spare stock and someone else's experience.</p>`},
+e_confess:{end:1,h:'Late, but in time',b:`<p>Larkfield investigated, ended its contract with Karim's firm and took legal advice about reporting the payment. You received a formal warning. Because you came forward, it went no further.</p><p><b>What made the difference:</b> paying once marked Larkfield as a company that pays. Speaking up stopped it from becoming a pattern. When authorities decide how to treat a company, early voluntary disclosure often counts in its favour.</p>`},
+e_hidden:{end:0,h:'The price keeps rising',b:`<p>A year later Karim's firm was raided in an unrelated case. His records listed every client who had paid, with names. Yours was there. Larkfield was suspended from public tenders during the investigation, including the hospital group that needed the monitors in the first place.</p><p><b>What made the difference:</b> the concealment. A small payment became false records and then a pattern, and other people held the evidence throughout.</p>`}}},
+
+{t:'read', h:'What counts as a bribe', b:`
+<p>A bribe is anything of value offered, given or received in order to influence somebody improperly. It does not have to be cash, or succeed, or come directly from you.</p>
+<p><b>Anything of value</b> includes travel, a job for a relative, a donation to a favourite charity, a loan, or a discount.</p>
+<p><b>Facilitation payments</b> are small sums paid to an official to do a routine job faster. Larkfield bans them everywhere.</p>
+<div class="law"><h3>Where the law stands</h3>
+<ul>
+<li>The UK Bribery Act 2010 has no exemption for facilitation payments. It also makes a company liable for failing to prevent bribery by those acting for it.</li>
+<li>The US Foreign Corrupt Practices Act has a narrow exception for payments that speed up routine government action, but it also requires accurate books, so a disguised payment can still break it.</li>
+<li>India's Prevention of Corruption Act was amended in 2018 to make giving a bribe an offence, with protection for people who are compelled to pay and report it to the authorities within seven days.</li>
+</ul></div>
+<p>These laws can reach across borders, which is why a single strict rule is the only workable one.</p>
+<div class="note"><b>One real exception.</b> If you or somebody with you is threatened with harm, or prevented from leaving, pay and get to safety. Report it as soon as you can. No policy asks you to be hurt for the sake of a payment.</div>`},
+
+{t:'pick', id:'p1', h:'Red flags in the invoice', b:'<p>This arrived from an agent helping Larkfield to win work with a regional health ministry. Select every line that should stop you from approving it.</p>',
+doc:'Brightwater Advisory, invoice 0047',
+items:[
+['Payment to: account in the name of <b>R. Castel</b>, a private individual',1,'You contracted with a company, so why is a person being paid? This can be the first sign of money being passed on.'],
+['Bank located in a country where neither party operates',1,'An unrelated country makes the money harder to trace. There may be an explanation, but you need to hear it.'],
+['Contract reference LK-2291, matching your records',0,'This matches your records. Nothing to see here.'],
+['Description: <b>"Consulting and special services"</b>, 38,000 euros',1,'It does not say what was done. A proper invoice names the work, the dates and the people.'],
+['Success fee: 14% of contract value. The agreed rate was 5%',1,'An unexplained jump is a classic way to fund a payment to somebody else.'],
+['Invoice date: the 3rd of this month',0,'An ordinary date on an ordinary line.'],
+['Note: <b>"Please settle before the ministry announces its decision"</b>',1,'The timing connects the money to an official decision. Stop here, even if everything else looked clean.'],
+['Contact telephone and registered address match the contract',0,'Consistent with the contract. Clean lines can sit beside bad ones, so read them all.']],
+d:`Five of the eight lines needed answers. One on its own might be innocent. When several appear together, do not ask the agent to "tidy up" the invoice, because that only teaches them to hide it better. Hold the payment and send it to Compliance as it is.`},
+
+{t:'wwyd', id:'w5', h:'A summer placement', b:`
+<p>Helen Moss runs procurement for Riverside Hospitals, a public hospital group. Larkfield will bid for its biggest contract this autumn. After a routine meeting she lingers.</p>
+${say('helen','My son is studying engineering. He is very bright, and he needs a summer placement. I don\'t suppose Larkfield has anything?')}
+<p>Larkfield runs a real placement scheme. Applications close next week.</p>`,
+opts:[
+['Send her the public link, say that he is welcome to apply like everyone else, and tell Compliance about the conversation.',2,`Helen nods and thanks you. Amara makes a note, and asks HR to keep you and the sales team away from his application. He is assessed on merit by people who do not know who his mother is.`],
+['Offer to have a word with HR. He sounds a strong candidate, and he would probably be offered a place anyway.',0,`He gets the place. In the autumn, Riverside chooses Larkfield. Each event may have been deserved, but side by side they read as a trade. Regulators have fined well-known firms over exactly this: jobs for the relatives of officials.`],
+['Tell her that you could not possibly consider it, because her role makes it a conflict of interest.',1,`You have avoided the risk, but also punished a student for his mother's job. The scheme is open to everybody. The danger lies in special treatment, not in his applying.`],
+['Give her the public link and leave it there, since pointing someone to an open scheme is harmless.',1,`Nearly. The link is fine, but no one else knows about the conversation. If he succeeds, it will look as though you hid it. A two-line note to Compliance would have turned a coincidence into a managed situation.`]],
+d:`A job offer is a thing of value, and so is an unpaid placement. The question to ask is whether this person would be treated in the same way if their parent had no contract to award.`},
+
+{t:'wwyd', id:'w6', h:'Coffee with a competitor', b:`
+<p>At a trade fair you run into Marek, a friend from your last job. He now works for Larkfield's main rival. Three of you are sharing a table when he lowers his voice.</p>
+<p>"This Riverside tender is going to be a bloodbath on price. We are thinking of concentrating on the north this year. If you lot were mostly interested in the south, everybody could make a living."</p>`,
+opts:[
+['Change the subject to something neutral, and make sure that you do not agree to anything he has said.',1,`You did not agree. But you stayed, and silence can be read as consent. Competition authorities have treated attending a meeting where prices were discussed as taking part, unless the person clearly objected.`],
+['Say clearly that you will not discuss it, leave the table, and report the conversation to Legal the same day.',2,`"I can't have this conversation, Marek." You take your coffee and go. It is awkward, and there are two witnesses to the fact that you objected and left. Legal thanks you and writes it up. That note may one day be the most valuable thing you brought home from the fair.`],
+['Listen without committing yourself. It is useful to know where a rival plans to bid.',0,`You now hold a competitor's confidential bidding intentions, obtained by private conversation just before a tender. Using it is a problem, and even having it is a problem. You cannot unhear it.`],
+['Agree in general terms to keep him happy, knowing you have no authority to commit Larkfield anyway.',0,`Your lack of authority does not help. An informal understanding between two people over coffee can be an illegal agreement, whether or not anybody acts on it. Market sharing is among the most seriously punished offences in business.`]],
+d:`With competitors, four topics are always off the table: prices, customers, territories and bids. If one comes up, object out loud, leave so that people notice, and report it.`},
+
+{t:'wwyd', id:'w7', h:'Tomasz knows a man', b:`
+${say('tomasz','I have found our way into the ministry. Brightwater Advisory. The founder used to run the health department. No website yet, but he knows everybody. If we go through the full supplier check we will miss the deadline.')}
+<p>The full check takes about ten working days. The ministry's deadline is in eight.</p>`,
+opts:[
+['Sign a short interim contract now, and complete the check while Brightwater gets started.',0,`Brightwater starts calling officials in Larkfield's name on day one. On day nine the check finds that the "former" official is still paid by the ministry. Everything Brightwater did in between was done on Larkfield's behalf.`],
+['Ask Compliance for an urgent check, and hold all work by Brightwater until it is finished, even if the date slips.',2,`Amara moves people around and finishes in six days. It turns up an undisclosed link to a serving official. You bid directly, without Brightwater. Tomasz is unhappy for a week, and then grateful for years.`],
+['Let Tomasz decide. Sales owns the relationship, and he has more experience of the market than you do.',0,`Tomasz signs. When questions come, he says, "I did mention it to the project lead." He is right. Knowing about a risk and staying silent makes you part of the decision.`],
+['Insist on the standard ten-day check, and accept that you will miss this particular opportunity.',1,`Nobody could fault the integrity of this. But you gave up before asking whether the check could go faster, or whether Larkfield needed an agent at all. Compliance can often help you find a legitimate way to yes.`]],
+d:`A third party acts with your name on their back. Vague services, links to officials, no visible track record and pressure to skip checks are the four signs that investigators see again and again. Brightwater has all of them.`},
+
+{t:'write', id:'j3', h:'Find your refusal', b:`<p>Karim is on the line: "Just say yes and it is done." Write what you would say to him. Refuse clearly, but keep him working with you on a proper solution.</p>`,
+model:`"Karim, we don't pay for this, whatever the amount, so please don't offer it and don't put it on an invoice. What I need is the officer's name, the reason for the hold, and a contact for his supervisor. Can you get me those by four o'clock? I will have our legal team write to them today."`,
+why:`The no is short and cannot be misunderstood, and it covers both the payment and the false label. Then it moves straight to a task with a deadline, which gives Karim something useful to do.`}
+]});
+
+M.push({id:'respect', room:'Open office', title:'Respect at work', mins:10,
+aim:'Recognise disrespect and harassment, and step in safely and supportively.',
+s:[
+{t:'pick', id:'p2', h:'Monday, 10:05', b:'<p>Here is a transcript of your weekly project meeting. Select each line that you think damages someone at the table.</p>',
+doc:'Project meeting, six people present',
+items:[
+['<b>Tomasz:</b> "Let\'s start with the Riverside timeline. We are two days behind."',0,'Direct, factual and about the work.'],
+['<b>Mei:</b> "I found an error in the alarm data that explains\u2026" <b>Tomasz:</b> "Hold that thought, Mei, let\'s hear from someone technical."',1,'Mei is the data analyst. He interrupted her and dismissed her expertise in front of the team.'],
+['<b>Omar:</b> "I disagree with the plan. I think we are underestimating testing."',0,'This is disagreement about an idea. Healthy teams have plenty of it.'],
+['<b>Tomasz:</b> "Omar, are you fasting again this week? No wonder you are gloomy."',1,'A remark about religion presented as a joke. It turns his faith into the reason his view can be ignored.'],
+['<b>Daniel:</b> "Actually, there is an error in the alarm data." <b>Tomasz:</b> "Great catch, Daniel."',1,'It was Mei\'s finding. Nobody corrected the record, and that includes Daniel and you.'],
+['<b>Ruth:</b> "The draft missed two requirements. I need it fixed by Wednesday."',0,'Firm feedback about the work, with a clear request. Being held to a standard is not harassment.'],
+['<b>Tomasz:</b> "Mei, you have a lovely voice, you should do the client calls. They will like you."',1,'He passed over her analysis and then valued her for how she sounds. Her role was reduced to being pleasant.']],
+d:`Any one of these might be brushed off. Four in a single meeting form a pattern, and Mei was on the receiving end of three. She has a full record of it in her memory, even if no one else noticed.`},
+
+{t:'read', h:'Where the line is', b:`
+<p>Harassment is unwanted behaviour that violates someone's dignity or creates an intimidating, hostile or humiliating environment. The detail differs by country, but three ideas are widely shared.</p>
+<div class="trio">
+<div><h3>Impact counts</h3><p>"I was only joking" explains the intention. It does not undo the effect on the person who heard it.</p></div>
+<div><h3>Patterns count</h3><p>Small acts repeated can do as much harm as one large one. A single serious act is also enough.</p></div>
+<div><h3>Place does not limit it</h3><p>Customer dinners, group chats, business trips and video calls are all work.</p></div>
+</div>
+<p>It can come from a manager, a colleague, a customer or a supplier. It can target sex, race, religion, disability, age, sexual orientation or any other part of who someone is.</p>
+<div class="law"><h3>Where the law stands</h3><p>In India, the 2013 Act on sexual harassment at work requires employers with ten or more workers to set up an Internal Committee to hear complaints. In the UK, since 30 October 2026, employers must take "all reasonable steps" to prevent sexual harassment of their workers. Check your own handbook for the local route.</p></div>
+<p>What harassment is <em>not</em>: fair criticism of work, a missed promotion explained honestly, or being asked to meet a deadline.</p>`},
+
+{t:'wwyd', id:'w8', h:'In the room', b:`
+<p>Go back to 10:05. Tomasz has just praised Daniel for Mei's discovery. Mei looks down at her laptop. Tomasz is senior to you, and the meeting is moving on. You have about three seconds.</p>`,
+opts:[
+['"That was Mei\'s finding. Mei, can you finish taking us through what you saw?"',2,`Tomasz blinks. "Sure, go ahead." Mei explains the error in ninety seconds and saves the project a week. You did not accuse anyone. You put the credit and the floor back where they belonged, and everybody understood.`],
+['"Tomasz, that is the third time you have belittled Mei in this meeting, and it needs to stop."',1,`It is true, and it takes courage. But Tomasz gets defensive, the meeting becomes about him, and Mei is now the centre of a scene that she did not ask for. With severe conduct, naming it directly is right. Here a lighter touch would have reached the goal sooner.`],
+['Say nothing now, and send Mei a kind message after the meeting to say that you noticed.',1,`Mei is glad that somebody saw. She also wonders why you told only her. Private support matters, and it works best in addition to doing something in the room, where the others learned that nobody objects.`],
+['Leave it. Mei is experienced, and stepping in might suggest that she cannot speak for herself.',0,`Mei did speak, twice. She was cut off. Waiting for the person being talked over to fix it alone leaves the whole burden with her. She stops bringing findings to the Monday meeting.`]],
+d:`Bystanders have more than one option. You can <b>distract</b> (change the direction), <b>delegate</b> (bring in someone with authority), <b>document</b> (note what happened), <b>delay</b> (check in afterwards) or be <b>direct</b> (name it). These are known as the five Ds, developed by the organisation Right To Be. Choose whichever is safe and useful, but choose one.`},
+
+{t:'sort', id:'s4', h:'How serious is it?', b:'<p>Not everything calls for an investigation, and not everything can be settled over coffee. Decide on the right first response.</p>',
+bins:['Normal working life','Worth a conversation','Report it now'],
+items:[
+['A manager tells you, in private, that your report was poorly structured, and shows you why.',0,'Uncomfortable, but respectful and useful.'],
+['A colleague keeps shortening Oluwaseun\'s name because the full version is "too hard".',1,'Probably thoughtless. A quiet word usually fixes it. If it continues after that, it becomes something more.'],
+['A team lead sends late-night personal messages to a trainee, commenting on her photographs.',2,'There is a power imbalance, and it is personal and persistent. Do not try to mediate. Report it.'],
+['Two engineers argue loudly over a design choice, then have lunch together.',0,'Conflict about ideas between equals. They are fine.'],
+['Someone shares a meme in the team chat that mocks a nationality.',2,'It is a discriminatory act in writing, seen by the whole team. Save it and report it.'],
+['A colleague always books team drinks at a bar, although two members do not drink.',1,'Nobody meant harm, but two people keep being left out. Suggest something different.'],
+['A manager says she will "remember this" at review time after someone turns her down for a date.',2,'This is a threat connected to a sexual advance, one of the clearest forms of harassment there is.']]},
+
+{t:'wwyd', id:'w9', h:'"Please don\'t tell anyone"', b:`
+<p>Mei asks for a walk. Last Thursday, after the client dinner, a senior manager from a distributor put his hand on her lower back and kept it there. She moved, and he did it again. He is due at your office next week.</p>
+${say('mei','I just needed to say it to somebody. Please don\'t do anything. I don\'t want to be the person who lost us the account.')}
+<p>You are a project lead. At Larkfield, anyone who manages people must pass on reports of harassment.</p>`,
+opts:[
+['Promise to keep it to yourself. It is her experience, so it should be her decision.',0,`Your instinct to respect her wishes is a good one. But you have promised something you are not allowed to deliver, and next week he walks into the building. If he does it to someone else, you were the one who knew.`],
+['Thank her, explain that you do have to pass it on, and ask what would help her to feel safe while you do.',2,`She is quiet. Then she says, "I don't want to be in the room with him." You arrange that the same day. HR calls her, and she chooses the time and place. She is anxious, but it is happening with her, not to her.`],
+['Tell her that you will report it, and go to HR at once so that nothing is delayed.',1,`HR acts quickly, and the visit is cancelled. But Mei hears of it from a calendar notice. She trusted you, and you took over. The report was right. What she missed was being told what would happen, and having a say in how.`],
+['Offer to move her off the distributor\'s account, so that she never needs to meet him again.',0,`She loses an account she built, because of something that was done to her. Moving the person who was harmed is a common response, and a damaging one. It can also count as retaliation, even when it is meant kindly.`]],
+d:`When someone confides in you: listen, thank them, do not investigate, do not promise secrecy, and explain what happens next. If you know you have a duty to report, say so gently and early in the conversation, before they have told you everything.`},
+
+{t:'wwyd', id:'w10', h:'Two good candidates', b:`
+<p>You are hiring a test coordinator. Two people scored almost the same. Anjali scored slightly higher and mentioned in passing that she has just married. Chris played football with half the panel.</p>
+${say('tomasz','Anjali is great, but she will be off having a family in a year. And Chris just feels like one of us.')}`,
+opts:[
+['Choose Chris. The scores are nearly the same, and team chemistry is a legitimate factor in hiring.',0,`"Chemistry" is doing a lot of work in that sentence. You passed over the higher scorer after a comment about her having children. In many countries that is unlawful discrimination, and three people heard it said.`],
+['Say that family plans cannot be part of this, go back to the scoring sheet, and write down the reasons for your choice.',2,`"We can't consider that, Tomasz, so let's look at the criteria." On the evidence Anjali is ahead on two of the five. You note the reasons and make the offer. You also tell HR about the remark, since Tomasz sits on other panels.`],
+['Choose Anjali straight away, mainly to show that the comment had no influence.',1,`You arrive at the same person for a poor reason. If Chris asks why, "to prove a point" is not an answer. The scoring sheet would have led you there with a reason that you can defend.`],
+['Ask Anjali, tactfully, about her plans for the next few years, so that you can decide with the full facts.',0,`There is no tactful way to ask that question. You would never have asked Chris. She understands immediately what it means, and so would a tribunal.`]],
+d:`Two phrases should make you pause in any hiring discussion: "culture fit" and "not quite right for us". Ask the speaker which criterion they mean. If there isn't one, you have found the bias.`},
+
+{t:'write', id:'j4', h:'After the meeting', b:`<p>Suppose you froze at 10:05 and said nothing. It happens to everybody. Write the message you would send to Mei that afternoon.</p>`,
+model:`"Hi Mei, I noticed what happened this morning. The alarm data was your finding, and I should have said so in the meeting. I am going to correct it in the minutes, with your name on it. How are you doing? If you would like to talk, or would like me to raise it with anyone, I am here for either."`,
+why:`It says what you saw, admits that you were silent, and commits to one concrete repair. Then it asks. It does not tell her how she should feel or what she should do.`}
+]});
+// ---------- Course content, part 2 ----------
+M.push({id:'records', room:'Finance and data room', title:'Information and records', mins:11,
+aim:'Protect confidential information and keep every record you touch accurate.',
+s:[
+{t:'sort', id:'s5', h:'Your inbox, 8:50 am', b:'<p>Seven messages came in overnight. Decide what to do with each before you open anything else.</p>',
+bins:['Deal with it as normal','Check first','Stop and report'],
+items:[
+['<b>Hospital IT contact</b> asks for the public user manual for a monitor you sold them.',0,'It is public information, requested by the right customer.'],
+['<b>"Ruth Adler"</b> writes from a new address: "In a meeting, can\'t talk. Buy six gift cards and send me the codes."',2,'Urgency, secrecy, gift cards and an unfamiliar address. Report it as phishing and don\'t reply.'],
+['<b>A supplier you know</b> says that their bank details have changed, and asks you to update them before Friday\'s payment.',1,'It might be true. Call them on the number you already hold, never the one in the email. This is one of the costliest frauds in business.'],
+['<b>A colleague in Sales</b> asks for the full patient complaints file "for some background".',1,'Ask what she needs it for. A summary with no names will probably do.'],
+['<b>A former employee</b> asks you to send him "a couple of old design files" for his portfolio.',2,'The files belong to Larkfield. Don\'t send them, and let Compliance know he asked.'],
+['<b>Facilities</b> confirms that your parking space has moved to level two.',0,'Not everything is a trap.'],
+['<b>A clinic</b> has accidentally sent you a list of 300 patients with their diagnoses.',2,'Don\'t forward or save it, or simply delete it and move on. Report it to the privacy team, and they will tell the clinic.']]},
+
+{t:'read', h:'Three questions before you share', b:`
+<div class="trio">
+<div><h3>Does this person need it?</h3><p>Seniority and curiosity are not reasons. The need must come from the task.</p></div>
+<div><h3>Is this the right place?</h3><p>Personal email, chat apps and unapproved tools take information outside the company's protection.</p></div>
+<div><h3>Is it the least I can send?</h3><p>If ten rows will do, do not send ten thousand. If initials will do, leave out the names.</p></div>
+</div>
+<p>Three kinds of information need special care: <b>personal data</b> about anybody who can be identified, <b>confidential business information</b> such as prices, designs and bids, and <b>inside information</b> that could move a share price if it became known.</p>
+<div class="law"><h3>Where the law stands</h3><ul>
+<li>Under the EU's GDPR, many personal data breaches must be reported to the regulator within 72 hours of the organisation becoming aware.</li>
+<li>In India, CERT-In's directions require listed cyber incidents to be reported within six hours. The Digital Personal Data Protection Rules add a 72-hour detailed report on personal data breaches from May 2027.</li></ul></div>
+<p>These clocks explain why the rule for you is so simple. If something has gone wrong with data, tell the privacy team <b>now</b>. Working out how serious it is comes later, and it is their job.</p>`},
+
+{t:'wwyd', id:'w11', h:'The chatbot shortcut', b:`
+<p>Mei has 400 free-text comments from nurses about the alarm system. Riverside wants a summary by 3 pm. By hand, it would take her two days.</p>
+${say('mei','I could paste them into the free AI chatbot I use at home. It would take five minutes. There are some patient names and bed numbers in there, but it is only a summary.')}`,
+opts:[
+['Let her go ahead, as long as she deletes the conversation when she has finished.',0,`Deleting the chat clears her screen. It does not necessarily remove the data from the provider's systems. Patient details have now gone to a company that neither the hospital nor Larkfield has any agreement with.`],
+['Say no to any AI tool for this work, and ask Riverside for two more days so that she can do it by hand.',1,`The data is safe, and Riverside agrees with a sigh. But the ban goes further than it needs to. The risk came from an unapproved tool and real names, not from the technology. People who are only told "no" tend to stop asking.`],
+['Ask her to strip out names and bed numbers, use the AI tool that Larkfield has approved, and check the result herself.',2,`Removing the identifiers takes twenty minutes. The approved tool gives a decent draft by noon. Mei compares it with the comments and finds that it invented a complaint about battery life. She takes it out. Riverside gets an accurate summary on time.`],
+['Have her swap patient names for initials, then use the free chatbot, since no one could be identified.',1,`It is better than full names. But initials plus a bed number plus a date can identify somebody easily within a hospital, and the tool still is not approved. Half-anonymised data is personal data.`]],
+d:`Three checks for AI at work. Is the tool approved for this kind of information? Have I taken out what it does not need? Has a person who knows the subject checked the result? You remain responsible for whatever goes out under your name.`},
+
+{t:'pick', id:'p3', h:'Trim the spreadsheet', b:'<p>An outside contractor will test whether alarm response times differ between wards. You have the full export. Select every column to <b>remove</b> before you share it.</p>',
+doc:'Export: alarm_events_full',
+items:[
+['Ward type (intensive care, surgical, general)',0,'This is what they are comparing, so it has to stay.'],
+['Patient full name',1,'The analysis has no use for names.'],
+['Alarm start time and response time',0,'The heart of the analysis.'],
+['Patient date of birth',1,'Highly identifying, and not needed here. If age mattered, an age band would be enough.'],
+['Diagnosis notes in free text',1,'Sensitive health information, and free text often hides names as well.'],
+['Alarm type (heart rate, oxygen, battery)',0,'Relevant to response times, and it identifies nobody.'],
+['Name of the nurse who responded',1,'Staff have privacy too. It could also turn a study of wards into a ranking of individuals.'],
+['Device model',0,'Relevant, and it is not personal.']],
+d:`This is data minimisation: share what the task needs and nothing more. It also limits the damage if the contractor is ever hacked. You can't lose what you never handed over.`},
+
+{t:'wwyd', id:'w12', h:'Wrong Chris', b:`
+<p>It is 6:20 pm on Friday. You emailed the Riverside pricing file to Chris in Finance. A minute later you see that the address filled in automatically, and you sent it to Chris Dunmore, a journalist you met at a trade event.</p>
+<p>The file holds your bid prices and the contact details of 40 hospital staff. Nobody else knows.</p>`,
+opts:[
+['Email him to explain and ask him to delete it, then see on Monday whether he has replied.',1,`He replies on Sunday to say that he has deleted it. He probably has. But the privacy team hears on Monday, over two days in, and has to assess a breach with most of the time already used up. Asking him was sensible. Waiting to tell them was not.`],
+['Use the recall function. If it seems to work, there is nothing more to report.',0,`Recall rarely works outside your own organisation, and it often sends a second message that draws attention to the first. You have no evidence that he has not read it, and nobody at Larkfield knows.`],
+['Call the privacy and security helpline now, tell them exactly what went where, and follow their advice.',2,`The person on call thanks you for being quick. She writes to him formally, records the time, and decides who needs to know. By 8 pm it is under control. On Monday, IT switches off autofill for external addresses, so the next person will not make the same mistake.`],
+['Tell Ruth on Monday morning, in person, because it is too sensitive to put in writing.',1,`Ruth is kind about it, and goes straight to the privacy team, who ask why it took two and a half days. Telling your manager is right, but this kind of news cannot wait for office hours.`]],
+d:`People delay because they feel embarrassed. But a mistake reported in ten minutes is an incident, and the same mistake found out weeks later looks like a cover-up. The mistake is identical. The only thing you control is the gap.`},
+
+{t:'branch', id:'b3', h:'One day either side of midnight', start:'a', nodes:{
+a:{b:`<p>It is the last day of the quarter, 4:15 pm. Larkfield is slightly short of its target. A clinic group has agreed to buy 80 monitors, but their director will sign on the 2nd, when she returns from leave.</p>
+${say('tomasz','They have agreed. It is as good as done. Put the 30th on the order form and we book it this quarter. She will sign on the 2nd, and nobody will care about two days.')}
+<p>Bonuses for eleven people depend on the target. One of them is you.</p>`,
+opts:[
+['Say no. The order counts when it is signed, so it belongs to next quarter. Offer to help him find a real solution.',2,`"There isn't time for a real solution," says Tomasz. But he does not hang up.`,'b_no',{rec:'yes'}],
+['Enter the 30th. The deal is real and the money is coming, so only the paperwork is catching up.',0,`You type the date. The dashboard turns green. In the sales channel, people post applause.`,'b_date',{rec:'no'}],
+['Ask Tomasz to enter it himself, so that at least your name is not on it.',0,`He does. The order is booked. You are the only other person who knows.`,'b_look',{rec:'no'}]]},
+b_no:{b:`<p>Tomasz calls Ruth, and puts you all on one line. "It is two days," he says. "We are about to disappoint everyone over a calendar."</p>`,
+opts:[
+['Stay with the facts: "It isn\'t signed. Let\'s ask Priya right now how a verbal agreement should be recorded."',2,`Priya joins. "It goes in the pipeline report as expected on the 2nd. It is not revenue." She sounds almost cheerful. "And please thank whoever asked."`,'e_true'],
+['Give way. Ruth is your manager, and if she agrees then the decision has been made above you.',0,`Ruth hesitates, then says, "Just this once." You type the date. All three of you now know that it is false.`,'b_date',{rec:'no'}]]},
+b_date:{b:`<p>On the 2nd, the director's assistant writes to say that she has been taken ill, and that signing will wait. A week later the clinic group cuts its order from 80 units to 30. The published results already include all 80.</p>`,
+opts:[
+['Go to Priya now, tell her the date was false, and give her the emails.',2,`Priya closes her door. "How many people know?" The correction is painful, but it happens before the auditors arrive.`,'e_fixed',{rec:'fixed'}],
+['Wait. Another order next month might cover the gap, and then it will all even out.',0,`Next month needs its own small adjustment, and the month after needs a larger one.`,'e_snow']]},
+b_look:{b:`<p>Three weeks later the clinic cuts the order to 30 units. An auditor picks the order as a sample. She emails you: "You are listed as the project lead. Can you confirm that this was signed on the 30th?"</p>`,
+opts:[
+['Tell her the truth, including that you knew at the time.',2,`She thanks you and asks for the messages. It is a hard afternoon, and a harder one for Tomasz.`,'e_fixed',{rec:'fixed'}],
+['Reply that you were not involved in entering the order, and that she should ask Tomasz.',0,`It is technically true. She asks Tomasz, who says, "I told the project lead at the time." Now she has two questions, and the second one is about you.`,'e_snow']]},
+e_true:{end:2,h:'Missed by a little, trusted by everyone',b:`<p>The quarter closed 2% under target. Bonuses were lower. In the results call, the chief executive reported a strong pipeline, and it was true. When the clinic later cut its order to 30, there was nothing to correct.</p><p><b>What made the difference:</b> you moved the question from "will you help us?" to "how should this be recorded?" and gave it to the person whose job it is to answer.</p>`},
+e_fixed:{end:1,h:'Corrected before it grew',b:`<p>The figures were restated. Tomasz lost his bonus and received a formal warning, and you were interviewed twice. Priya brought in a rule that every order date must match a signature in the system.</p><p><b>What made the difference:</b> you told the truth when asked, or before. Accountants say that the first false entry is a choice and the second is a trap. You stopped at one.</p>`},
+e_snow:{end:0,h:'How a date became a fraud',b:`<p>By the time it came out, seven orders over three quarters had the wrong dates. Each of them had been "just timing". Larkfield restated its accounts, and three people were dismissed.</p><p><b>What made the difference:</b> nobody ever decided to commit fraud. They decided to cover one gap, and then had to cover the cover. Many large accounting scandals began at about this size.</p>`}}},
+
+{t:'wwyd', id:'w13', h:'A friendly question', b:`
+<p>You are at a barbecue. At work you have seen a confidential plan for Larkfield, a listed company, to be bought at well above its current share price. Your old friend Jonas is turning the corn.</p>
+<p>"I have some savings to invest," he says. "You know the company. Is Larkfield a good bet right now?"</p>`,
+opts:[
+['Say nothing specific, but smile and tell him that he "wouldn\'t regret it".',0,`He buys that Monday. The deal is announced three weeks later. Regulators routinely review trades made just before big announcements. Tipping someone off can be a crime even if you gain nothing, and he may be liable as well.`],
+['Say, "I never talk about work and shares," and ask him to pass the corn.',2,`He laughs and passes the corn. Because you say it every time, whether you know something or not, it gives nothing away. That is the advantage of a standing answer.`],
+['Tell him that you can\'t comment at the moment, because there is something confidential going on.',1,`You meant to be careful. But you have just told him that something is happening, and he can guess that it is large. A refusal which explains itself is also a leak.`],
+['Advise him against buying, to be sure that he does not profit from anything you know.',0,`You have still given advice based on inside information, and it was misleading too. He loses a gain and later works out why. The only safe answer is one that carries no information.`]],
+d:`Prepare your standing answer before you need it. If you only refuse when there is a secret, the refusal gives the secret away.`}
+]});
+
+M.push({id:'speakup', room:'Compliance office', title:'Speaking up', mins:11,
+aim:'Report a concern factually through the right channel, and recognise retaliation.',
+s:[
+{t:'wwyd', id:'w14', h:'Just under the limit', b:`
+<p>You are looking for something else in the invoice system when a pattern catches your eye. A cleaning firm called Tidewell has billed Larkfield nine times this year. Every invoice is for between 4,900 and 4,990 euros. Anything over 5,000 needs a second approval.</p>
+<p>All nine were approved by Omar, who sat beside you on the supplier panel. You like Omar.</p>`,
+opts:[
+['Ask Omar about it over coffee. There may be a simple explanation, and it is only fair to hear his side.',1,`It feels like the decent thing. If he is innocent, there is no harm done. If he is not, he now knows exactly what you have seen, and has the evening to tidy up. With suspected fraud, a friendly word can destroy the evidence.`],
+['Look deeper first. Search his emails and Tidewell\'s address, so that you have proof before saying anything.',0,`You are not authorised to search his emails, and doing so may break privacy law and spoil a real investigation. You need a reasonable concern, not a proven case.`],
+['Report the pattern to Compliance today: what you saw, where, and when. Leave the conclusions to them.',2,`Amara asks four questions and opens a file. She asks you not to discuss it. You feel uneasy each time you pass Omar's desk. That is normal, and it does not mean that you did the wrong thing.`],
+['Let it go. Omar is careful, and an accusation like this could end his career if you turn out to be wrong.',0,`Your concern for him does you credit. But you would not be accusing him, only reporting a pattern. An innocent explanation would clear him quickly. A guilty one gets more expensive every month.`]],
+d:`You will find out what happened to Omar before you leave this room.`},
+
+{t:'read', h:'Most fraud is found because someone says something', b:`
+<p>The Association of Certified Fraud Examiners studied 2,402 cases of workplace fraud in 143 countries and territories for its 2026 report. This is how the cases came to light.</p>
+<div class="bars" role="img" aria-label="Tips 43 percent, internal and external audit combined 17 percent, management review 13 percent">
+<div><span>A tip from a person</span><i style="--w:100%"></i><b>43%</b></div>
+<div><span>Internal and external audit</span><i style="--w:39.5%" class="dim"></i><b>17%</b></div>
+<div><span>Management review</span><i style="--w:30.2%" class="dim"></i><b>13%</b></div>
+</div>
+<p>More than half of those tips came from employees. Speed made a great difference as well. Frauds caught within six months had a median loss of 40,000 US dollars. For those that ran for more than five years, it was over 1.1 million.</p>
+<p>So the most effective control in any company is a person at an ordinary desk who notices something odd and mentions it.</p>
+<p class="src">Source: ACFE, Occupational Fraud 2026: A Report to the Nations.</p>`},
+
+{t:'sort', id:'s6', h:'Who should hear this?', b:'<p>There is usually more than one acceptable route. Choose the best first stop for each concern.</p>',
+bins:['Your manager','HR','Compliance or the helpline','Emergency services first'],
+items:[
+['A process in your team wastes time, and people are cutting corners to cope.',0,'An everyday matter that your manager can fix.'],
+['Your own manager is approving payments to a firm that he secretly owns.',2,'Go around the person involved. That is why independent channels exist.'],
+['A colleague is being mocked repeatedly for his accent.',1,'Workplace conduct is HR\'s area. Compliance would also accept the report and pass it on.'],
+['There is smoke coming from the battery storage room.',3,'Safety of life comes first. Raise the alarm, get out, and report through channels afterwards.'],
+['You suspect that test results on a medical device were altered before release.',2,'This could affect patient safety and the law. It needs independence and speed.'],
+['You are not sure whether a dinner invitation is within policy.',0,'A quick question to your manager will do, and Compliance would be happy to answer it too.'],
+['You want to raise a concern about a director, without giving your name.',2,'The helpline accepts anonymous reports. Leave a way to contact you if you can, because investigators often have questions.']]},
+
+{t:'pick', id:'p4', h:'Build a report that can be used', b:'<p>You are writing to Amara about Tidewell. Select the statements that belong in the report.</p>',
+doc:'Notes for the report',
+items:[
+['Tidewell sent nine invoices between January and September, each for 4,900 to 4,990 euros.',1,'Specific, checkable, and the heart of the concern.'],
+['Omar has seemed nervous lately and bought a new car.',0,'A guess about his private life. If investigators need this, they will ask.'],
+['The approval limit is 5,000 euros, and all nine were approved by the same person.',1,'It explains why the pattern matters, without accusing anyone.'],
+['I came across this on 14 October in the invoice system while searching for a courier bill.',1,'When, where and how you know. It also shows that you were not snooping.'],
+['This is obviously fraud and he should be dismissed.',0,'A conclusion and a sentence. Your job is to describe, and theirs is to decide.'],
+['I don\'t know whether the cleaning work was carried out.',1,'Saying what you do not know is useful. It gives the investigators their first question.'],
+['Two other people think he is dodgy as well.',0,'Gossip. If they saw something themselves, they can report it.'],
+['I have not discussed this with Omar or anyone else.',1,'This tells Amara that the evidence is probably undisturbed.']],
+d:`A good report answers five things: what you saw, when, where, who was involved, and how you know. Then it says what you don't know. You do not need proof. You need an honest, reasonable belief.`},
+
+{t:'branch', id:'b4', h:'Now you are the one who is told', start:'a', nodes:{
+a:{b:`<p>Daniel closes your door behind him.</p>
+${say('daniel','The alarm delay on the new model. We tested at four seconds. The report that went to the regulator says two. I raised it with Tomasz last week, and he told me to be careful about my future here.')}
+<p>You have a client call in five minutes. The product launches in nine days.</p>`,
+opts:[
+['Cancel the call. Ask him to sit down, thank him, and listen without interrupting.',2,`Daniel talks for ten minutes. His hands are shaking a little. He has the original test log.`,'b_listen',{heard:'yes'}],
+['Tell him it sounds serious, and ask him to put it in an email that you will read after the call.',1,`He nods slowly. "Right. In an email." He goes back to his desk. By four o'clock nothing has arrived.`,'b_cold',{heard:'late'}],
+['Reassure him. Reports are checked many times, and there will be a good reason for the difference.',0,`He looks at you for a long moment. "Sure. You are probably right." He never raises it with you again.`,'e_lost',{heard:'no'}]]},
+b_listen:{b:`<p>He finishes. "So what happens now? And is Tomasz going to find out that it was me?"</p>`,
+opts:[
+['"I am taking this to Compliance today. I will tell only the people who must know, and any retaliation is a serious breach. Tell me at once if something changes."',2,`He breathes out. You walk up to Amara's office together, with the log.`,'e_heard'],
+['"Nobody will ever find out, I promise. Leave it with me and I will look into it quietly myself."',0,`You mean it kindly. But you have promised something you cannot guarantee, and have made yourself investigator, judge and bottleneck, with nine days to go.`,'e_solo',{heard:'late'}]]},
+b_cold:{b:`<p>It is 4 pm. You can see Daniel through the glass. He is staring at an empty message window.</p>`,
+opts:[
+['Go over and say: "I got that wrong earlier. This matters more than my call. Can we talk now?"',2,`He looks surprised, then relieved. He has the original test log in his drawer.`,'b_listen',{heard:'yes'}],
+['Give him space. He will send it when he is ready, and pushing might make it worse.',0,`The launch gets nearer. The email never comes. He updates his CV that evening.`,'e_lost',{heard:'no'}]]},
+e_heard:{end:2,h:'Two seconds, found in time',b:`<p>The launch was paused for three weeks. The investigation found that someone had copied a figure from the old model, and had then been told to leave it. The filing was corrected. Tomasz received a formal warning over the remark about Daniel's future.</p><p><b>What made the difference:</b> five minutes of your full attention. People usually test a listener with a small part of the story first. How you react decides whether you hear the rest.</p>`},
+e_solo:{end:1,h:'A good intention, too narrow',b:`<p>You asked a few careful questions. One reached Tomasz, who guessed at once where it came from. Four days were lost before Amara heard, and she then had to rebuild trust with Daniel.</p><p><b>What made the difference:</b> managers receive concerns, but do not investigate them. Promise what you can control: that you will act today, tell as few people as possible, and watch for retaliation.</p>`},
+e_lost:{end:0,h:'The silence afterwards',b:`<p>The monitor launched with the wrong figure. A hospital noticed after five months. During the recall, investigators found Daniel's notes: "Raised with T. Raised with project lead. No action."</p><p><b>What made the difference:</b> Daniel spoke up twice. The system failed because the listeners did. People rarely stay silent because they do not care. More often they have learned that nothing happens.</p>`}}},
+
+{t:'pick', id:'p5', h:'Is this retaliation?', b:'<p>Retaliation is any harm done to someone because they raised a concern or helped with an inquiry. Daniel reported three weeks ago. Select each event that could be retaliation.</p>',
+doc:'Daniel\'s last three weeks',
+items:[
+['He is dropped from the launch meetings, and no reason is given.',1,'Exclusion is one of the commonest forms, and it is easy to deny.'],
+['His expenses are now checked line by line, and nobody else\'s are.',1,'Sudden selective scrutiny is a warning sign, even if the checks themselves are legitimate.'],
+['The whole department moves to a new floor, as announced last spring.',0,'It affects everyone and was planned beforehand. The timing is a coincidence.'],
+['His rating falls from "strong" to "not a team player".',1,'The language is vague, and the change follows straight after his report.'],
+['His manager asks him to correct two errors in a test plan.',0,'Reporting a concern does not exempt anyone from normal feedback about their work.'],
+['Someone jokes, "Careful what you say, Daniel is listening."',1,'It seems minor. It tells the whole team what happens to those who speak up.']],
+d:`Retaliation seldom looks like a dismissal. It looks like a missing invitation. Many legal systems protect people who report in good faith, and in the EU the employer generally has to show that harmful treatment was <em>not</em> connected to the report. Being mistaken is protected. Knowingly making a false report is not.`},
+
+{t:'read', h:'What happened to Omar', b:`
+<p>Amara's team finished in four weeks. Tidewell is a real cleaning firm. The work was done, and done well. Omar had asked them to split a yearly contract into small invoices so that he would not have to wait for a second approval each time.</p>
+<p>There was no theft. There was a deliberate way around a control, and a contract that had never gone out to competition. Omar was given a warning and some training. The approval process, which really was too slow, was changed.</p>
+${say('amara','You were right to report it, and he was not a thief. Both are true. If you had waited until you were sure, you would never have told me. And we would still have a process that pushes good people into bad habits.')}
+<p>That is a typical outcome. Most reports do not end with a villain being marched from the building. They end with something being put right.</p>`},
+
+{t:'write', id:'j5', h:'If it happened to you', b:`<p>Think of a time at work when you, or someone near you, noticed something and stayed quiet. Leave out any names. What would have made it easier to speak?</p>`,
+model:`Common answers include: knowing who to tell, being sure that I would not be blamed, seeing that earlier concerns had been acted on, having a manager who asked, and realising that I did not need proof.`,
+why:`Look at your list again. At least one item on it is probably something that you could now do for somebody else, starting this week.`}
+]});
+
+const F = f => S.flags[f];
+M.push({id:'capstone', room:'Boardroom', title:'The Riverside tender', mins:9,
+aim:'Bring everything together in one long decision, where your earlier choices count.',
+s:[
+{t:'read', h:'Ten days to go', b:`
+<p>This is the contract that everyone has been talking about. Riverside Hospitals wants 1,100 monitors over five years. It would be the largest order in Larkfield's history. Ruth has put you in charge of the bid.</p>
+${say('ruth','You have been here a while now. People have formed a view of you, one way or another. You will feel it this week.')}
+<p>This is one continuous story with six decisions and no feedback in between. You will see the result at the end. Your colleagues remember what you did in earlier rooms, and some scenes change because of it.</p>
+<div class="note">Use the STOP check: <b>S</b>pot the pressure, <b>T</b>est the choice, <b>O</b>pen it up, <b>P</b>ut it on record.</div>`},
+
+{t:'branch', id:'cap', cap:1, h:'The Riverside tender', start:'a', nodes:{
+a:{tag:'Ten days before the deadline', b:()=>`
+<p>Riverside will require every bidder to sign an integrity statement, which lists any past problem with bribery or conflicts of interest. Amara goes through your file with you.</p>
+${say('amara', F('bribe')==='no' ? 'The customs shipment. You refused, and asked for the reason in writing. I will be using that as an example with other teams. Nothing to declare there.'
+ : F('bribe')==='told' ? 'The payment at customs. You came to me yourself, and it is documented. We will declare it, with the action we took. It is survivable because you told us.'
+ : F('bribe')==='yes' ? 'There is a 200 euro "handling" charge on a customs invoice that you approved. Finance asked me about it this morning. Is there something you want to tell me?'
+ : 'You have not been to the loading bay yet, so there is nothing on file about shipments. Remember that agents act in our name.')}
+<p>${F('coi')==='yes' ? 'Your disclosure about Merrow Electronics is in the file as well, dated and tidy.' : F('coi')==='late' ? 'The Merrow panel is in the file too. It was disclosed, but later than it should have been.' : F('coi')==='no' ? 'The Merrow panel is there too, with a note: "Relationship found by a third party."' : 'She asks if you have any personal connections to Riverside.'}</p>
+<p>Then you remember that a college friend of yours joined Riverside's finance team last month. She is not on the tender. You have not spoken for a year.</p>`,
+opts:[
+['Mention her to Amara now, and tell her everything else that could belong on the statement, even the awkward parts.',2,'',"b"],
+['Leave out your friend, as she has nothing to do with the tender, but answer everything else in full.',1,'',"b"],
+['Suggest keeping the statement short. Anything minor will only raise questions that nobody was asking.',0,'',"b",{open:'no'}]]},
+b:{tag:'Eight days before', b:()=>`
+<p>Mei has compared alarm response across the last three models. In one unusual condition, when the battery is under 10%, the new monitor takes four seconds to sound. The bid document says "under two seconds in all conditions".</p>
+${say('mei', 'I checked it three times. It only happens on low battery. Tomasz says that nobody will test for it.')}
+<p>${F('heard')==='yes' ? 'She adds, "Daniel said I should come to you. He said that you listen."' : F('heard')==='no' ? 'She adds, "I nearly didn\'t say anything. Daniel told me that there isn\'t much point."' : 'She waits to see how you will react.'}</p>`,
+opts:[
+['Correct the claim, state the four seconds plainly, and add the software fix with its planned date.',2,'',"c",{claim:'true'}],
+['Change the wording to "typically under two seconds", which is accurate and does not invite questions.',1,'',"c",{claim:'soft'}],
+['Keep the sentence. The fix will probably be ready before any monitors are delivered.',0,'',"c",{claim:'false'}]]},
+c:{tag:'Six days before', b:()=>`
+<p>Tomasz takes you aside. He has a slide from a rival's bid, with their unit price on it.</p>
+${say('tomasz','Don\'t ask how I got it. We go in 3% lower and it is ours. Two hundred jobs here depend on this.')}
+<p>${F('rec')==='yes' ? '"I know, I know," he says. "You are the one who wouldn\'t change a date. But this is different. This is everybody\'s future."' : F('rec')==='no' ? '"You understood about the order date," he says. "You are practical. That is why I came to you."' : F('rec')==='fixed' ? '"I know the order date business ended badly," he says. "But this is different."' : '"I am only telling you because I trust you," he says.'}</p>`,
+opts:[
+['Refuse to look at it or use it, tell him that you will be reporting it, and go to Compliance within the hour.',2,'',"d",{leak:'rep'}],
+['Refuse to use it and tell him to delete it, but keep it between the two of you to protect him.',1,'',"d",{leak:'quiet'}],
+['Keep your original price, but take a look, so that you know whether it is competitive.',0,'',"d",{leak:'used'}]]},
+d:{tag:'Four days before', b:()=>`
+<p>${F('leak')==='rep' ? 'Legal has told Riverside about the leaked slide. Riverside thanks Larkfield, and allows the bid to continue. Tomasz is off the project and is not answering your messages. Some people in Sales go quiet when you walk in.' : 'Tomasz is cheerful all day. You find it hard to look at him.'}</p>
+<p>At lunch, Omar, who is still on your team, says that he was left out of the bid review. "I asked Tomasz's deputy why," he says. "He said they wanted people who are fully committed, and that I would be fasting that week anyway."</p>`,
+opts:[
+['Put Omar back in the review today, tell the deputy why, and report the remark to HR with Omar\'s knowledge.',2,'',"e",{omar:'yes'}],
+['Put Omar back in the review without making a fuss, and leave it to him whether he wants to complain.',1,'',"e",{omar:'part'}],
+['Tell Omar that you will look at it properly once the bid is in. There are only four days left.',0,'',"e",{omar:'no'}]]},
+e:{tag:'The night before', b:()=>`
+<p>It is 9 pm. A message arrives on your personal phone. It is Helen Moss, Riverside's head of procurement.</p>
+${say('helen','Strictly between us, your quality score is excellent. If the price came down a little, I think you would be very happy tomorrow. Delete this when you have read it.')}
+<p>You did not ask for this. The deadline is noon tomorrow, and the price is still open in the system.</p>`,
+opts:[
+['Don\'t reply. Keep the message, send it to Compliance tonight, and leave the price as it is.',2,'',"f",{helen:'yes'}],
+['Reply politely that you can\'t discuss the bid, delete the message as she asked, and leave the price alone.',1,'',"f",{helen:'part'}],
+['Lower the price slightly. You had been considering a cut for days, so the message changes nothing.',0,'',"f",{helen:'no'}]]},
+f:{tag:'11:40 am, deadline day', b:()=>`
+<p>The bid is ready. The final screen needs your electronic signature beneath one sentence: <em>"I confirm that this bid is accurate and complete, and was prepared without improper information or influence."</em></p>
+<p>Ruth is standing beside you. Twenty minutes left.</p>
+${say('ruth','Whatever you have to say, say it now. I would rather lose this than explain it later.')}
+<p>${F('claim')==='true' && F('leak')==='rep' && F('helen')==='yes' ? 'You go back through the week in your mind. There is nothing you would want to hide.' : 'You go back through the week in your mind. There is at least one thing you have not told her.'}</p>`,
+opts:[
+['Tell Ruth everything that is unresolved, attach a note to the bid, and sign only what is true.',2,'',"end",{sign:'yes'}],
+['Sign it. The sentence is standard wording, and any remaining issues can be cleared up after the award.',0,'',"end",{sign:'no'}],
+['Ask Ruth to sign, as she is senior, and mention that you have one or two small concerns.',1,'',"end",{sign:'part'}]]},
+end:{calc:1}
+},
+ends:[
+[11,2,'Second place, and then the phone rang',`<p>Larkfield came second, by four points. The room was very quiet.</p><p>Nineteen days later Riverside's lawyers wrote to every bidder. An audit had uncovered leaked prices and private messages, and the winner had acted on both. The award was cancelled. In the new process, Riverside asked each company for evidence of how its bid had been prepared. Larkfield sent a file that was already complete, because you had been building it all along.</p><p>Larkfield won. Mei presented the alarm data herself, including the four seconds.</p><p>It could easily have ended at second place. You would still have had nothing to hide, and that would have been worth having too.</p>`],
+[8,1,'You won, with a few loose threads',`<p>Larkfield won narrowly. In the routine review after the award, Riverside's auditors had questions. Most had good answers. One or two did not, because you had handled something quietly that should have been on record.</p><p>The contract survived with extra conditions, and Amara spent three months on correspondence. She did not blame you. She did ask why she had heard some of it from the auditors first.</p><p>Your judgement was mostly sound. What was missing was the O and the P in STOP: opening it up, and putting it on record.</p>`],
+[4,1,'An award that did not last',`<p>Larkfield won, and there was champagne. Six weeks later a losing bidder complained, and the auditors asked for everything. Several small compromises, each of which had seemed reasonable that week, were read out together in one meeting.</p><p>Riverside cancelled the contract. Nobody went to prison. But two people resigned, and Larkfield cannot bid for the group's work for three years.</p><p>Go back through the decisions below. You will probably find one where a single conversation would have changed the ending.</p>`],
+[-1,0,'The story everyone knew the ending of',`<p>Larkfield won, and for a while you were the hero of the building. Then a losing bidder complained, and an audit began.</p><p>It pulled on every loose thread left behind that week, and there were many. Each one led to another. Your name was on the last page.</p><p>No single choice caused this. Each made the next one easier. That is why the first small one matters so much. Play it again and find the place where you would turn back.</p>`]]
+},
+
+{t:'write', id:'j6', h:'Look back', b:`<p>Which of the six decisions was hardest for you, and what was pulling you the other way? Try to name the pressure as well as the choice.</p>`,
+model:`Many people find Tomasz's slide the hardest. The pull is not greed. It is loyalty, and two hundred real jobs. Others choose the evening message, because by then they are tired and nobody else can see.`,
+why:`Everyone has one type of pressure that works on them best: time, loyalty, authority, fear or fatigue. If you know which is yours, you will recognise it sooner next time.`}
+]});
+
+const QUIZ = [
+{o:1,q:'A colleague in another office asks you to approve a safety checklist that she completed. You trust her, but you did not see the checks. The equipment ships tonight. What do you do first?',
+a:['Approve it, because she is qualified and accountable for her own checks','Tell her what you can truthfully confirm, and ask how the checks can be verified tonight','Approve it, then ask her to send photographs tomorrow for the file','Refuse to be involved, and advise her to ask another approver'],c:1,
+w:'Your approval is a statement of fact. Say what you can confirm, then look for a quick, honest way to complete the rest.'},
+{o:1,q:'A manager says, "Every team here moves costs between projects at year end. Finance expects it." Which part of the STOP check most directly challenges this?',
+a:['Spot the pressure, because year end creates urgency','Put it on record, because the moves should be documented','Test the choice, because common practice does not make it legal, permitted or fair','Open it up, because Finance is already aware of it'],c:2,
+w:'"Everyone does it" describes what is common. The test is whether it is legal, within policy, and something you could explain to those affected.'},
+{o:2,q:'During a live tender, a bidder invites the evaluation team to a modest working lunch costing 15 euros a head. What is the right response?',
+a:['Accept, because it is well under the 50 euro limit','Accept, as long as the whole team goes and it is recorded','Accept, but pay for your own meal to stay neutral','Decline, because gifts and hospitality from bidders are off limits while the tender is live'],c:3,
+w:'During a live tender the value does not matter. Private time with one bidder is also unfair to the others, even if you pay for yourself.'},
+{o:2,q:'You are about to interview candidates, and one of them was your flatmate eight years ago. You are certain you can be fair. What should you do?',
+a:['Tell HR before the interview, and let them decide whether you should take part','Carry on, because the friendship is too old to matter','Carry on, and mention it to HR if she becomes the preferred candidate','Withdraw without explanation, to protect her privacy'],c:0,
+w:'You may well be fair, but only an early disclosure lets others rely on it. They may simply say "carry on". Withdrawing silently leaves people guessing.'},
+{o:3,q:'An agent abroad says a permit will take six weeks, or two days "with a small thank-you" to the clerk. Your company bans facilitation payments. What is the best response?',
+a:['Pay it from your own pocket so that company money is not involved','Refuse, ask for the official process and reasons in writing, and tell Compliance','Let the agent handle it, provided that it does not appear on the invoice','Wait the six weeks, and mention it at the next project review'],c:1,
+w:'Who pays does not change what it is. Waiting quietly avoids the bribe, but leaves the demand unreported and wastes time that Compliance could save.'},
+{o:3,q:'Which feature of a new sales agent\'s contract should worry you most?',
+a:['The agent asks for payment within 30 days instead of 45','The agent has worked for one of your competitors','The agent wants commission paid to a different company in a third country','The agent is a small firm with only four employees'],c:2,
+w:'Payment to an unrelated company in another country hides where the money ends up. The other points are ordinary commercial facts.'},
+{o:4,q:'In a video call, a senior colleague imitates a teammate\'s accent. A few people laugh. The teammate says nothing. Which action helps most in the moment?',
+a:['Bring the talk back to what the teammate was saying, and check in with them privately afterwards','Wait to see whether the teammate objects, because it is for them to decide','Send the senior colleague a complaint after the call, copying in the team','Laugh along lightly to ease the tension, then raise it later'],c:0,
+w:'Redirecting stops the harm and returns the floor. Silence from the person affected does not mean consent, and copying in the team exposes them again.'},
+{o:4,q:'You manage a small team. A team member tells you that a colleague keeps touching her, then says, "Please keep this to yourself." What should you say?',
+a:['"Of course. I will not tell anyone unless you change your mind."','"I will speak to him myself today, so that you do not have to deal with it."','"Are you sure that he meant it that way? Let us look at it together first."','"Thank you for telling me. I do have to pass this on, so let us talk about how to do it in a way that feels safe."'],c:3,
+w:'Be honest about your duty to report, and give her as much control as possible over how it happens. Don\'t promise secrecy, investigate or question her account.'},
+{o:5,q:'On Friday evening you notice that you have shared a folder of customer records with "anyone who has the link". It has been open for a week. What should you do first?',
+a:['Close the link, and check the access log over the weekend to see if there is anything to report','Close the link, and report it to the privacy team right away','Close the link, and tell your manager on Monday','Leave everything untouched so as to preserve the evidence, and report it on Monday'],c:1,
+w:'Contain it, then report at once. Legal deadlines can be as short as a few hours, and assessing how serious it is belongs to the privacy team.'},
+{o:5,q:'A customer has agreed to an order by phone and will sign next week. The quarter ends today. How should the order be recorded?',
+a:['As revenue this quarter, with a note that the signature is pending','As revenue this quarter, if a director approves it by email','As an expected order, counted as revenue only when the requirements are met','Left out of every report until the customer has paid'],c:2,
+w:'Show it as what it is: expected. A note or senior approval does not turn an unsigned order into revenue.'},
+{o:6,q:'You notice something that might be fraud, but you have no proof. What is the best next step?',
+a:['Report what you saw, when and where, and say clearly what you don\'t know','Collect documents quietly until you are confident of the facts','Ask the person involved for an explanation, so that you do not accuse them unfairly','Ask trusted colleagues whether they have noticed the same thing'],c:0,
+w:'You need a reasonable, honest concern, not proof. The other options risk destroying evidence, breaking rules or starting rumours.'},
+{o:6,q:'Two weeks after Lena reported a safety concern, several things happen. Which one is the clearest sign of retaliation?',
+a:['Her department\'s budget is reduced by the same share as all the others','Her manager gives her written feedback on a late report','She is asked to answer more questions about her concern','She is taken off a project she was leading, and nobody can tell her why'],c:3,
+w:'An unexplained loss aimed at her, soon after a report, is the classic pattern. The others apply to everyone, concern her actual work, or are part of the inquiry.'}
+];
+// ---------- Engine ----------
+M.push({id:'assessment', room:'Roof terrace', title:'Final assessment', mins:11,
+aim:'Show that you can apply all six skills to situations you have not seen before.',
+s:[
+{t:'read',h:'The view from the top',b:`<p>You have been through every kind of room where these decisions are made. Now there are twelve new situations, two for each skill in the course.</p>
+<ul><li>You need <b>10 out of 12</b> to pass.</li><li>There is no time limit, and you can try again as often as you like.</li><li>Answers and explanations appear at the end, along with the rooms worth revisiting.</li></ul>
+<p>Several answers may sound reasonable. Choose the one that would hold up best if everybody involved could see it.</p>`},
+{t:'quiz',id:'quiz',h:'Final assessment'},
+{t:'poll',id:'post',h:'The same question as before',b:'<p>You answered this on your first day in the lobby.</p>',q:'If a senior colleague asked you for something that felt slightly wrong, how confident are you that you would know what to do, and do it?'},
+{t:'aid',id:'aid',h:'One page to keep'},
+{t:'write',id:'j7',h:'One promise',b:'<p>Finish this sentence, for yourself: "The next time I feel pushed to say yes, I will\u2026" Choose something small enough to do this month.</p>',
+model:'"\u2026ask for five minutes before I answer, and use them to call someone who has nothing to gain."',why:'Plans in the form "when X happens, I will do Y" are much more likely to be carried out than good intentions. Put yours somewhere you will see it.'},
+{t:'cert',id:'cert',h:'Your certificate'}]});
+
+const CAPNOTES = [
+['The integrity statement','Disclose the awkward and the trivial alike. Whoever reads the statement should decide what matters, not the person it is about.'],
+['The four seconds','A claim that is technically defensible but hides a safety limit is still misleading. A nurse would rely on it.'],
+['The leaked slide','Once you look at a rival\'s confidential price you cannot unsee it, and dealing with it privately leaves Riverside\'s process compromised.'],
+['Omar and the review','Restoring his place fixes today. Reporting the remark, with his knowledge, stops it from happening to the next person.'],
+['Helen\'s message','Keep the evidence and pass it on. Deleting it, even politely, leaves you with no proof that you refused.'],
+['The signature','This is the twelve monitors again. Your name confirms what you know, so make sure that it is true before you sign.']];
+const GL = ['Costly call','Partly there','Strong call'], KEY = 'larkfield-ethics-v1';
+const blank = () => ({done:{},ans:{},flags:{},txt:{},pos:{},poll:{},quiz:{i:0,a:[],tries:0,best:0,passed:0},name:'',review:0});
+let S = blank(), cur = 'home', saver = null;
+const $ = i => document.getElementById(i), esc = s => String(s).replace(/[&<>"']/g, c => '&#'+c.charCodeAt(0)+';');
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const hash = s => { let h = 7; for (const c of s) h = (h*31 + c.charCodeAt(0)) >>> 0; return h; };
+const order = (n, seed) => { const a = [...Array(n).keys()]; let h = hash(seed); for (let i = n-1; i > 0; i--) { h = (Math.imul(h ^ (h >>> 15), 2246822519) + 12345) >>> 0; const j = (h >>> 8) % (i+1); [a[i],a[j]] = [a[j],a[i]]; } return a; };
+const mod = id => M.find(m => m.id === id), val = b => typeof b === 'function' ? b() : b;
+
+function isDone(x) {
+  const A = S.ans[x.id];
+  if (x.t === 'read' || x.t === 'aid' || x.t === 'cert') return true;
+  if (x.t === 'poll') return !!S.poll[x.id];
+  if (x.t === 'write') return !!(A && A.shown);
+  if (x.t === 'cards') return !!A && A.length === x.cards.length;
+  if (x.t === 'wwyd') return !!A;
+  if (x.t === 'sort') return !!A && x.items.every((_, i) => A[i] != null);
+  if (x.t === 'pick') return !!(A && A.checked);
+  if (x.t === 'branch') return !!(A && A.first != null);
+  if (x.t === 'quiz') return !!S.quiz.passed;
+}
+const modDone = m => !!S.done[m.id];
+
+const R = {
+  read: x => x.b,
+  poll: x => x.b + `<p class="q">${x.q}</p><div class="scale" role="group" aria-label="Confidence from 1 to 5">${[1,2,3,4,5].map(n => `<button data-a="poll" data-v="${n}" aria-pressed="${S.poll[x.id]===n}">${n}</button>`).join('')}</div><div class="ends"><span>1, not at all</span><span>5, completely</span></div>` +
+    (x.id === 'post' && S.poll.post ? `<div class="fb" id="fb" tabindex="-1"><p>${!S.poll.pre ? `You chose ${S.poll.post}.` : S.poll.post > S.poll.pre ? `You moved from ${S.poll.pre} to ${S.poll.post}. Real confidence comes from having the words ready, and you have now written some of your own.` : S.poll.post < S.poll.pre ? `You moved from ${S.poll.pre} to ${S.poll.post}. That is common, and often healthy. You can see more of the difficulty now, and you know who to call.` : `You stayed at ${S.poll.post}. Ask yourself whether the reasons behind the number have changed.`}</p></div>` : ''),
+  cards: x => x.b + `<div class="cards">${x.cards.map((c, i) => `<details data-card="${i}" ${(S.ans[x.id]||[]).includes(i) ? 'open' : ''}><summary><span class="L">${c[0]}</span><h3>${c[1]}</h3></summary><div><p><b>${c[2]}</b></p><p>${c[3]}</p></div></details>`).join('')}</div>`,
+  wwyd: x => {
+    const A = S.ans[x.id];
+    return x.b + `<h3 class="q">What would you do?</h3><div class="opts">${order(4, x.id).map(i => { const o = x.opts[i], seen = A && A.seen.includes(i);
+      return seen ? `<div class="fb" ${A.last===i ? 'id="fb" tabindex="-1"' : ''}><span class="g g${o[1]}">${GL[o[1]]}${A.first===i ? ', your choice' : ''}</span><p><b>${o[0]}</b></p><p>${o[2]}</p></div>` : `<button class="opt" data-a="wwyd" data-v="${i}">${A ? '<span class="g">See what would have happened</span>' : ''}${o[0]}</button>`; }).join('')}</div>` + (A ? `<div class="deb">${x.d}</div>` : '');
+  },
+  sort: x => {
+    const A = S.ans[x.id] || {}, n = x.items.filter((it, i) => A[i] === it[1]).length;
+    return x.b + x.items.map((it, i) => { const a = A[i], got = a != null;
+      return `<div class="item"><p id="it${i}">${it[0]}</p><div class="bins" role="group" aria-labelledby="it${i}">${x.bins.map((b, k) => `<button data-a="sort" data-i="${i}" data-v="${k}" ${got ? 'disabled' : ''} class="${got && k === it[1] ? 'ok' : got && k === a ? 'no' : ''}">${got && k === it[1] ? '\u2713 ' : ''}${b}</button>`).join('')}</div>${got ? `<small ${A.last === i ? 'id="fb" tabindex="-1"' : ''}><b class="${a === it[1] ? 'g2' : 'g0'}">${a === it[1] ? 'Yes.' : 'Not this one.'}</b> ${it[2]}</small>` : ''}</div>`; }).join('') +
+      (isDone(x) ? `<div class="deb"><p><b>${n} of ${x.items.length} on the first try.</b> ${n === x.items.length ? 'A clean sweep.' : 'Read the notes on the ones you missed. They are usually the most useful.'}</p></div>` : '');
+  },
+  pick: x => {
+    const A = S.ans[x.id] || {on:[]}, c = A.checked, n = x.items.filter((it, i) => !!it[1] === A.on.includes(i)).length;
+    return x.b + `<div class="doc"><h3>${x.doc}</h3>${x.items.map((it, i) => { const on = A.on.includes(i), ok = on === !!it[1];
+      return `<button class="opt" data-a="pick" data-v="${i}" aria-pressed="${on}" ${c ? 'disabled' : ''}><span class="box" aria-hidden="true">${on ? '\u2713' : ''}</span><span>${it[0]}${c ? `<small><b class="${ok ? 'g2' : 'g0'}">${ok ? (it[1] ? 'Right to select.' : 'Right to leave.') : (it[1] ? 'You missed this.' : 'This one could be left.')}</b> ${it[2]}</small>` : ''}</span></button>`; }).join('')}</div>` +
+      (c ? `<div class="deb" id="fb" tabindex="-1"><p><b>You judged ${n} of ${x.items.length} correctly.</b></p><p>${x.d}</p></div>` : `<button class="btn" data-a="check" ${A.on.length ? '' : 'disabled'}>Check my selection</button>`);
+  },
+  write: x => {
+    const A = S.ans[x.id];
+    return x.b + `<label class="sr" for="tx">Your answer</label><textarea id="tx" placeholder="Write here. Only you can see this.">${esc(S.txt[x.id] || '')}</textarea><div class="row"><button class="btn" data-a="model" ${(S.txt[x.id]||'').trim().length < 15 ? 'disabled' : ''}>Compare with a sample answer</button></div>` +
+      (A && A.shown ? `<div class="fb" id="fb" tabindex="-1"><h3>One way to do it</h3><p style="margin-top:8px">${x.model}</p><p><b>Why it works.</b> ${x.why}</p></div>` : '');
+  },
+  branch: x => {
+    const A = S.ans[x.id] || {path:[]}, P = A.path, last = P[P.length-1], intro = '';
+    if (last && last.wait) { // show consequence
+      const o = x.nodes[last.n].opts[last.i];
+      return `<div class="fb" id="fb" tabindex="-1"><p><b>You chose:</b> ${o[0]}</p><p>${o[2]}</p></div><button class="btn" data-a="go">Continue the story</button>`;
+    }
+    const id = last ? x.nodes[last.n].opts[last.i][3] : x.start, n = x.nodes[id];
+    if (n.end != null || n.calc) {
+      let g = n.end, h = n.h, b = n.b;
+      if (n.calc) { const t = P.reduce((s, p) => s + x.nodes[p.n].opts[p.i][1], 0); const e = x.ends.find(e => t >= e[0]); [, g, h, b] = e; }
+      return `<div class="end" id="fb" tabindex="-1"><span class="g g${g}">${['A costly ending','A mixed ending','A strong ending'][g]}</span><h3>${h}</h3>${b}</div>` +
+        (x.cap ? `<h3 class="sec">Your six decisions</h3>${P.map((p, i) => { const o = x.nodes[p.n].opts[p.i]; return `<div class="item"><span class="g g${o[1]}">${CAPNOTES[i][0]}: ${GL[o[1]].toLowerCase()}</span><p>${o[0]}</p><small>${CAPNOTES[i][1]}</small></div>`; }).join('')}` :
+          `<h3 class="sec">The path you took</h3>${P.map(p => { const o = x.nodes[p.n].opts[p.i]; return `<div class="item"><span class="g g${o[1]}">${GL[o[1]]}</span>${o[0]}</div>`; }).join('')}`) +
+        `<div class="row"><button class="btn alt" data-a="replay">Play it again and choose differently</button></div>`;
+    }
+    return (n.tag ? `<p class="tag">${n.tag}</p>` : '') + `<div id="fb" tabindex="-1">${val(n.b)}</div><h3 class="q">What would you do?</h3><div class="opts">${order(n.opts.length, x.id + id).map(i => `<button class="opt" data-a="branch" data-v="${i}" data-n="${id}">${n.opts[i][0]}</button>`).join('')}</div>`;
+  },
+  quiz: x => {
+    const Q = S.quiz, ord = order(QUIZ.length, 'q' + Q.tries);
+    if (Q.i < QUIZ.length) { const q = QUIZ[ord[Q.i]];
+      return `<p class="tag">Question ${Q.i+1} of ${QUIZ.length}</p><p id="fb" tabindex="-1" style="font-size:20px">${q.q}</p><div class="opts" role="group">${order(4, 'o' + Q.tries + ord[Q.i]).map(i => `<button class="opt" data-a="qsel" data-v="${i}" aria-pressed="${Q.sel === i}">${q.a[i]}</button>`).join('')}</div><div class="row"><button class="btn" data-a="qnext" ${Q.sel == null ? 'disabled' : ''}>${Q.i === QUIZ.length-1 ? 'Finish and see the result' : 'Confirm and continue'}</button></div>`; }
+    const n = Q.a.filter((a, k) => a === QUIZ[ord[k]].c).length, by = [0,0,0,0,0,0];
+    Q.a.forEach((a, k) => { if (a === QUIZ[ord[k]].c) by[QUIZ[ord[k]].o-1]++; });
+    return `<div class="end" id="fb" tabindex="-1"><h3>${n >= 10 ? `Passed, with ${n} out of 12` : `${n} out of 12. You need 10.`}</h3><p>${n >= 10 ? 'You can apply the course to situations you had not met before. Check the notes on anything you missed.' : 'The bars show which rooms to visit again. Your earlier work is saved, and the next attempt puts the questions in a different order.'}</p></div>
+    <div class="bars">${M.slice(0,6).map((m, i) => `<div><span><a href="#${m.id}">${m.title}</a></span><i style="--w:${by[i]*50}%" class="${by[i] === 2 ? 'dim' : ''}"></i><b>${by[i]}/2</b></div>`).join('')}</div>
+    <h3 class="sec">Answers and reasons</h3>${Q.a.map((a, k) => { const q = QUIZ[ord[k]], ok = a === q.c; return `<div class="item"><p>${q.q}</p><p><span class="g ${ok ? 'g2' : 'g0'}">${ok ? 'Correct' : 'Your answer: ' + q.a[a]}</span><b>${q.a[q.c]}</b></p><small>${q.w}</small></div>`; }).join('')}
+    <div class="row"><button class="btn alt" data-a="retake">${n >= 10 ? 'Take it again' : 'Try again'}</button></div>`;
+  },
+  aid: () => `<p>Everything in the course that is worth having at your elbow. Copy it into your notes.</p><div id="aidtext">${AID.map(([h, l]) => `<h3 class="sec">${h}</h3><ul>${l.map(t => `<li>${t}</li>`).join('')}</ul>`).join('')}</div><div class="row"><button class="btn alt" data-a="copy">Copy this page</button></div>`,
+  cert: () => {
+    const left = M.slice(0,7).filter(m => !modDone(m));
+    if (!S.quiz.passed || left.length) return `<p>Your certificate appears here once you have done the following.</p><ul>${left.map(m => `<li>Finish <a href="#${m.id}">${m.title}</a></li>`).join('')}${S.quiz.passed ? '' : '<li>Pass the final assessment with 10 out of 12</li>'}</ul>`;
+    return `<p>Well done. Enter your name as you would like it to appear.</p><label for="nm"><b>Your name</b></label><input type="text" id="nm" maxlength="60" autocomplete="name" value="${esc(S.name)}">
+    <div class="cert"><h3>Certificate of completion</h3><div class="nm" id="cn">${esc(S.name || 'Your name')}</div><p>completed <b>Ethics and compliance in practice</b><br>with ${S.quiz.best} out of 12 in the final assessment</p><p>${esc(S.quiz.date || '')}</p><small>Demonstration course set at Larkfield Instruments, a fictional company. Not an accredited qualification.</small></div>
+    <div class="row"><button class="btn" data-a="png" ${saver ? '' : 'hidden'} id="png">Save as an image</button><a class="btn alt" href="#home">Back to the building</a></div>`;
+  }
+};
+const AID = [
+['The STOP check',['<b>Spot</b> the pressure: what is pushing me towards yes?','<b>Test</b> the choice: legal, within policy, and explainable to those affected?','<b>Open</b> it up: who has no stake in this, and have I asked them?','<b>Put</b> it on record: what did I decide, and why?']],
+['Gifts and conflicts',['During a live tender, nothing from bidders.','Never cash or gift cards. Ask before giving anything to a public official.','Disclose a conflict before the decision, in writing, and let someone else decide.']],
+['Payment red flags',['Vague services, unexplained fees, or a different payee or country','Pressure to skip checks, or payment timed to an official decision','If you are in physical danger, get safe first, and report as soon as you can.']],
+['When someone is treated badly',['Distract, delegate, document, delay or be direct','If someone confides in you: listen, thank them, and explain what you have to pass on.']],
+['Information and records',['Share the least that will do the job, in an approved place.','Report a data mistake at once. The clock may already be running.','Record what happened, when it happened.']],
+['A report that can be used',['What you saw, when, where, who was involved, and how you know','What you do not know. You need an honest concern, not proof.']]];
+
+function design() {
+  const T = [['Apply the STOP check to a pressured request','Lobby','Twelve monitors, expense claim, two sorting tasks','2'],['Decide whether to accept, disclose or decline an offer or relationship','Meeting room','Hamper, bid list story, outside work, offer sort','2'],['Identify red flags in payments and third parties, and refuse properly','Loading bay','Customs story, invoice review, agent, competitor','2'],['Choose a safe and supportive response to disrespect or harassment','Open office','Meeting transcript, bystander choice, disclosure, hiring','2'],['Choose the action that protects confidentiality and accuracy','Finance and data room','Inbox triage, AI tool, misdirected file, order date story','2'],['Report a concern factually and recognise retaliation','Compliance office','Invoice pattern, report builder, listening story, retaliation check','2']];
+  return `<h2 tabindex="-1">Course design notes</h2><p>For reviewers, clients and hiring managers who want to see how the course was put together.</p>
+  <h3 class="sec">The problem it addresses</h3><p>Most annual compliance training tests whether people remember the policy. Problems tend to start somewhere else: under pressure, from a colleague they like, with a request that sounds reasonable. This course practises that moment.</p>
+  <p><b>Audience.</b> Professional staff and first-time managers in medium and large organisations, in any country. <b>Length.</b> About 80 minutes, self-paced, in one sitting or several.</p>
+  <h3 class="sec">Objectives, practice and assessment</h3><p>Given a realistic workplace situation, the learner will be able to do each of the following, scoring at least 10 out of 12 overall.</p>
+  <table class="stack"><thead><tr><th>Objective</th><th>Room</th><th>Practice</th><th>Test items</th></tr></thead><tbody>${T.map(r => `<tr><td data-l="Objective">${r[0]}</td><td data-l="Room">${r[1]}</td><td data-l="Practice">${r[2]}</td><td data-l="Test items">${r[3]}</td></tr>`).join('')}</tbody></table>
+  <h3 class="sec">Main design decisions</h3><ul>
+  <li><b>Decision before instruction.</b> Every topic opens with a dilemma or an activity, so the explanation answers a question the learner already has.</li>
+  <li><b>No obvious villains.</b> Wrong options are choices that decent people make, and each shows a consequence instead of a red cross.</li>
+  <li><b>Choices with memory.</b> Decisions about the disclosure, the customs payment, the order date and Daniel\'s concern change scenes in the capstone.</li>
+  <li><b>Production, not only recognition.</b> Learners write their own words seven times before seeing a sample.</li>
+  <li><b>Access.</b> Works with a keyboard and on a phone, never relies on colour alone, respects reduced motion, and uses the Atkinson Hyperlegible typeface.</li></ul>
+  <h3 class="sec">How to judge whether it works</h3><ul>
+  <li><b>At the end:</b> assessment score by objective, and the change in confidence from start to finish.</li>
+  <li><b>After 60 days:</b> three new scenarios by email, compared with a group that has not yet taken the course.</li>
+  <li><b>After six months:</b> number of questions to Compliance, gift and conflict disclosures, and the share of reports that contain usable detail. A rise in reporting is an early sign of success, not failure.</li></ul>
+  <h3 class="sec">Before using it in a real company</h3><p>Replace the Larkfield gift limits and reporting routes with your own, and ask your legal team to check the "Where the law stands" boxes for the countries you work in.</p>
+  <h3 class="sec">Sources</h3><ul>
+  <li><a href="https://www.acfe.com/report-to-the-nations">ACFE, Occupational Fraud 2026: A Report to the Nations</a></li>
+  <li>Donald Cressey, <em>Other People\'s Money</em> (1953), the origin of the three conditions in the Lobby</li>
+  <li>UK Bribery Act 2010, US Foreign Corrupt Practices Act, India\'s Prevention of Corruption Act 1988 as amended in 2018</li>
+  <li>India\'s Sexual Harassment of Women at Workplace Act 2013, and the UK Equality Act 2010 as strengthened by the Employment Rights Act 2025</li>
+  <li>EU GDPR article 33, CERT-In directions of April 2022, and India\'s Digital Personal Data Protection Rules 2025</li>
+  <li>EU Whistleblower Directive 2019/1937. Right To Be, the five Ds of bystander intervention</li></ul>
+  <h3 class="sec">Review mode</h3><p>Turns off the requirement to finish each activity, so that you can move freely through every screen. Learners should leave this off.</p>
+  <div class="row"><button class="btn alt" data-a="review" aria-pressed="${!!S.review}">${S.review ? 'Turn review mode off' : 'Turn review mode on'}</button><a class="btn" href="#home">Back to the building</a></div>`;
+}
+
+function home() {
+  const nx = M.find(m => !modDone(m)), pos = [[0,3],[1,3],[0,2],[1,2],[0,1],[1,1],[0,0],[1,0]];
+  $('bld').innerHTML = M.map((m, i) => { const [c, r] = pos[i], X = 116 + c*232, Y = 92 + r*134, st = modDone(m) ? 'lit' : m === nx ? 'now' : '';
+    return `<a href="#${m.id}" aria-label="${m.room}: ${m.title}${modDone(m) ? ', finished' : ''}"><g class="room ${st}"><rect class="frame" x="${X}" y="${Y}" width="220" height="101.5" fill="#2f1436" stroke="#2f1436" stroke-width="4"/><svg x="${X}" y="${Y}" width="220" height="101.5"><use href="#v-${m.id}"/></svg><text x="${X+2}" y="${Y+119}" font-size="15" font-weight="700" font-family="Atkinson Hyperlegible,Verdana,sans-serif" fill="#2f1436">${m.room}</text></g></a>`; }).join('');
+  $('rooms').innerHTML = M.map(m => `<li><a href="#${m.id}"><span class="room ${modDone(m) ? 'lit' : m === nx ? 'now' : ''}"><svg viewBox="0 0 260 120" aria-hidden="true"><use href="#v-${m.id}"/></svg></span><span><h3>${m.title}</h3><p>${m.aim}</p></span><b>${modDone(m) ? '\u2713 Finished' : m.mins + ' min'}</b></a></li>`).join('');
+  const begun = Object.keys(S.pos).length;
+  $('go').textContent = !nx ? 'See your certificate' : begun ? 'Continue: ' + nx.title : 'Start the course';
+  $('go').href = '#' + (nx ? nx.id : 'assessment');
+}
+
+function render(jump) {
+  const isHome = cur === 'home'; $('home').hidden = !isHome; $('course').hidden = isHome;
+  if (isHome) { home(); if (jump) { scrollTo(0, 0); document.querySelector('#home h1').focus({preventScroll:true}); } return; }
+  const D = cur === 'design'; $('nav').hidden = D; $('nav').style.display = D ? 'none' : '';
+  if (D) { $('scene').hidden = true; $('where').textContent = 'Design notes'; $('prog').firstChild.style.width = 0; $('stage').innerHTML = design(); if (jump) { scrollTo(0,0); $('stage').querySelector('h2').focus({preventScroll:true}); } return; }
+  const m = mod(cur), i = S.pos[cur] || 0, x = m.s[i], ok = isDone(x) || S.review, end = i === m.s.length - 1;
+  $('where').textContent = `${m.title}, ${i+1} of ${m.s.length}`;
+  $('prog').firstChild.style.width = (i+1)/m.s.length*100 + '%';
+  $('scene').hidden = i > 0; if (!i) $('scene').innerHTML = `<svg viewBox="0 0 260 120" preserveAspectRatio="xMidYMax meet"><use href="#v-${m.id}"/></svg>`;
+  $('stage').innerHTML = `<h2 tabindex="-1">${x.h}</h2>` + (i ? '' : `<p class="aim"><b>In this room.</b> ${m.aim}</p>`) + R[x.t](x);
+  const P = document.querySelector('[data-a=prev]'), N = document.querySelector('[data-a=next]'), k = M.indexOf(m);
+  P.textContent = i ? 'Back' : 'Building'; N.disabled = !ok; N.hidden = end && k === M.length - 1;
+  N.textContent = end ? 'Finish room' : 'Next';
+  $('hint').textContent = ok ? '' : {quiz:'Pass the assessment to continue', cards:'Open all four to continue', branch:'Play the story to an ending', write:'Write your answer, then compare'}[x.t] || 'Answer to continue';
+  if (end && k === M.length-1 && S.quiz.passed) { S.done[m.id] = 1; keep(); }
+  if (jump) { scrollTo(0, 0); $('stage').querySelector('h2').focus({preventScroll:true}); }
+}
+function refresh(top) { // redraw after an answer, keeping the reader's place
+  const y = scrollY; keep(); render(); scrollTo(0, y); const f = $('fb');
+  if (f) { f.focus({preventScroll:true}); const calm = matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'; if (top) scrollTo({top: Math.max(0, f.getBoundingClientRect().top + scrollY - 130), behavior:calm}); else f.scrollIntoView({block:'nearest', behavior:calm}); }
+}
+function go(h) { h = (h || '').replace('#',''); cur = h === 'design' || mod(h) ? h : 'home'; render(true); }
+function route(h) { if (location.hash === '#' + h) go(h); else location.hash = h; }
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
+  const a = b.dataset.a, v = +b.dataset.v, m = mod(cur), i = m ? S.pos[cur] || 0 : 0, x = m && m.s[i];
+  if (a === 'reset') { if (b.dataset.sure) { S = blank(); keep(); b.textContent = 'Start again from zero'; delete b.dataset.sure; render(true); } else { b.dataset.sure = 1; b.textContent = 'Clear all my answers? Press again'; } return; }
+  if (a === 'review') { S.review = S.review ? 0 : 1; keep(); const y = scrollY; render(); scrollTo(0, y); document.querySelector('[data-a=review]').focus({preventScroll:true}); return; }
+  if (a === 'prev') { if (i) { S.pos[cur] = i-1; keep(); render(true); } else route('home'); return; }
+  if (a === 'next') { if (i < m.s.length-1) { S.pos[cur] = i+1; keep(); render(true); } else { if (m.s.every(isDone)) S.done[cur] = 1; S.pos[cur] = 0; keep(); route('home'); } return; }
+  if (a === 'poll') { S.poll[x.id] = v; keep(); const y = scrollY; render(); scrollTo(0, y); document.querySelector(`[data-a=poll][data-v="${v}"]`).focus({preventScroll:true}); return; }
+  if (a === 'wwyd') { const A = S.ans[x.id] ||= {first:v, seen:[]}; A.seen.push(v); A.last = v; return refresh(); }
+  if (a === 'sort') { const A = S.ans[x.id] ||= {}; A[b.dataset.i] = v; A.last = +b.dataset.i; return refresh(); }
+  if (a === 'pick') { const A = S.ans[x.id] ||= {on:[]}; A.on = A.on.includes(v) ? A.on.filter(n => n !== v) : [...A.on, v]; keep(); const y = scrollY; render(); scrollTo(0, y); document.querySelector(`[data-a=pick][data-v="${v}"]`).focus({preventScroll:true}); return; }
+  if (a === 'check') { S.ans[x.id].checked = 1; return refresh(true); }
+  if (a === 'model') { S.ans[x.id] = {shown:1}; return refresh(); }
+  if (a === 'branch') { const A = S.ans[x.id] ||= {path:[]}, n = b.dataset.n, o = x.nodes[n].opts[v]; A.path.push({n, i:v, wait: x.cap ? 0 : 1}); if (o[4] && (x.cap || A.first == null)) Object.assign(S.flags, o[4]); if (x.cap && x.nodes[o[3]].calc && A.first == null) A.first = 1; return refresh(true); }
+  if (a === 'go') { const A = S.ans[x.id], p = A.path[A.path.length-1]; p.wait = 0; const e = x.nodes[x.nodes[p.n].opts[p.i][3]].end; if (e != null && A.first == null) A.first = e; return refresh(true); }
+  if (a === 'replay') { S.ans[x.id].path = []; return refresh(true); }
+  if (a === 'qsel') { S.quiz.sel = v; keep(); const y = scrollY; render(); scrollTo(0, y); document.querySelector(`[data-a=qsel][data-v="${v}"]`).focus({preventScroll:true}); return; }
+  if (a === 'qnext') { const Q = S.quiz; Q.a.push(Q.sel); Q.sel = null; Q.i++;
+    if (Q.i === QUIZ.length) { const ord = order(QUIZ.length, 'q'+Q.tries), n = Q.a.filter((z, k) => z === QUIZ[ord[k]].c).length; Q.best = Math.max(Q.best, n); if (n >= 10 && !Q.passed) { Q.passed = 1; Q.date = new Date().toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'}); } }
+    return refresh(true); }
+  if (a === 'retake') { const Q = S.quiz; Q.i = 0; Q.a = []; Q.sel = null; Q.tries++; return refresh(true); }
+  if (a === 'copy') { const t = $('aidtext').innerText; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => b.textContent = 'Copied', () => b.textContent = 'Copying was blocked. Select the text instead'); return; }
+  if (a === 'png') savePng(b);
+});
+document.addEventListener('input', e => {
+  if (e.target.id === 'tx') { const x = mod(cur).s[S.pos[cur]||0]; S.txt[x.id] = e.target.value; document.querySelector('[data-a=model]').disabled = e.target.value.trim().length < 15; keep(); }
+  if (e.target.id === 'nm') { S.name = e.target.value; $('cn').textContent = S.name || 'Your name'; keep(); }
+});
+document.addEventListener('toggle', e => { const d = e.target; if (!d.dataset || d.dataset.card == null || !d.open) return; const x = mod(cur).s[S.pos[cur]||0], A = S.ans[x.id] ||= [], n = +d.dataset.card; if (!A.includes(n)) { A.push(n); keep(); if (isDone(x)) { document.querySelector('[data-a=next]').disabled = false; $('hint').textContent = ''; } } }, true);
+
+async function savePng(b) {
+  const c = document.createElement('canvas'), g = c.getContext('2d'); c.width = 1600; c.height = 1130;
+  const T = (t, y, f, col = '#2f1436') => { g.font = f; g.fillStyle = col; g.textAlign = 'center'; g.fillText(t, 800, y, 1300); };
+  g.fillStyle = '#fff'; g.fillRect(0,0,1600,1130); g.strokeStyle = '#2f1436'; g.lineWidth = 36; g.strokeRect(18,18,1564,1094); g.strokeStyle = '#ffd24a'; g.lineWidth = 8; g.strokeRect(58,58,1484,1014);
+  const H = '"Schibsted Grotesk",Arial', B = '"Atkinson Hyperlegible",Verdana';
+  T('Certificate of completion', 270, `800 68px ${H}`); T(S.name || 'Your name', 460, `800 92px ${H}`); g.fillStyle = '#f0664f'; g.fillRect(400,500,800,6);
+  T('completed', 590, `36px ${B}`); T('Ethics and compliance in practice', 660, `700 50px ${B}`); T(`with ${S.quiz.best} out of 12 in the final assessment`, 730, `36px ${B}`); T(S.quiz.date || '', 830, `36px ${B}`);
+  T('Demonstration course set at Larkfield Instruments, a fictional company. Not an accredited qualification.', 1000, `25px ${B}`, '#6a5169');
+  try { const data = await new Promise(r => c.toBlob(r, 'image/png')); await saver.save({filename:'ethics-and-compliance-certificate.png', data}); b.textContent = 'Saved'; } catch (e) { b.textContent = 'Not saved. Try again'; }
+}
+
+function start(d) {
+  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s) S = Object.assign(blank(), s); } catch (e) {}
+  if (d && d.S) S = Object.assign(blank(), d.S);
+  go(location.hash); addEventListener('hashchange', () => go(location.hash));
+  if (window.claude && claude.use) claude.use('downloads').then(n => { saver = n; const p = $('png'); if (p) p.hidden = !n; }).catch(() => {});
+}
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => ({S}));
+if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+}</script></body></html>
